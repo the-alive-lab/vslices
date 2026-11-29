@@ -20,6 +20,22 @@ La [guía de uso](usage-guide/README.md) presenta un **orden natural para invest
 
 Preservar la continuidad semántica entre la comprensión del trabajo y las realizaciones estudiadas, sin confundir significado organizacional, construcción conceptual, responsabilidad técnica y decisiones de implementación.
 
+## Principio — El alcance del trabajo limita la realización, no necesariamente el entendimiento
+
+La comprensión del dominio no debe empobrecerse artificialmente para ajustarse al alcance de una Feature particular. A su vez, reconocer conocimiento del dominio no obliga a formalizarlo íntegramente en un modelo ni a realizarlo mediante software.
+
+Distinguir:
+
+- **Comprensión del dominio:** qué significado reconocemos, con qué evidencia y límites.
+- **Modelo semántico:** qué conocimiento seleccionamos y representamos para un propósito, preservando el significado pertinente.
+- **Realización:** qué parte de esa comprensión necesita materializarse para satisfacer el trabajo y las responsabilidades dentro del alcance correspondiente.
+
+El alcance orienta también la investigación y la selección del modelo: no exige conocer exhaustivamente el dominio ni introducir abstracciones sin presión observable. Una realización parcial puede ser suficiente sin negar el conocimiento que deja fuera. La evidencia de realización puede motivar revisiones de la comprensión.
+
+**Procedencia (2026-11-29):** explicitación de un principio previamente implícito, reconocida por Hernán y Limen durante el estudio de SP2-72 en SERVIU. Una asignación de recursos puede financiar varios compromisos, y el monto destinado a cada compromiso pertenece semánticamente a su relación. Reconocer ese significado no demuestra que la Feature de carga de cartera necesite registrar dicha granularidad. Se conserva la distinción sin imponer una realización.
+
+Este principio es coherente con la distinción entre Domain, Domain Knowledge y Domain Model de [Foundations](../../foundations/README.md), y con [System Realizations](concepts/system-realizations.md). No redefine sus autoridades.
+
 ## Documentación
 
 - [Conceptos](concepts/README.md): definiciones propietarias de los conceptos del mecanismo, sus relaciones y límites.
