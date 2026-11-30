@@ -205,3 +205,7 @@ Each application is a **contextual projection** of relevant definitions and supp
 Canonical material should preserve material distinctions while remaining concise. The README need not become an application form: link to the appropriate history, decisions, hypotheses, research, evidence, and realizations, preserving their status and authority. Do not present proposed capabilities, unverified results, unconfirmed partners, or future commitments as established facts. Recheck current claims and obtain appropriate approval before submission.
 
 **Sufficiency criterion:** an author should be able to derive a faithful proposal from this repository and its explicit references without reconstructing most of the project's context from scratch. This is a documentation objective, not a promise that any application can be completed without further work.
+
+## Cross-suite resource efficiency principle
+
+[Resource Efficiency Without Experiential Compromise](principles/resource-efficiency.md) establishes resource efficiency and quality of experience on constrained hardware as an active Suite orientation, without prescribing a universal technology. The linked Spanish definition is canonical.

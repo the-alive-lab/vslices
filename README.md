@@ -208,3 +208,7 @@ Cada postulación constituye una **proyección contextual** de las definiciones 
 El material canónico debe conservar distinciones importantes sin dejar de ser conciso. No necesitamos convertir el README en un formulario: debemos enlazar la historia, decisiones, hipótesis, investigación, evidencia y realizaciones pertinentes, respetando su estado y autoridad. No presentemos capacidades propuestas, resultados sin verificar, colaboradores sin confirmar ni compromisos futuros como hechos establecidos. Las afirmaciones actuales requieren comprobación y aprobación pertinente antes de enviar una postulación.
 
 **Criterio de suficiencia:** quien redacte una propuesta debería poder derivar una postulación fiel desde este repositorio y sus referencias explícitas sin tener que reconstruir la mayor parte del contexto del proyecto. Esto es un objetivo documental, no una promesa de que toda postulación pueda completarse sin trabajo adicional.
+
+## Principio transversal de eficiencia
+
+[Resource Efficiency Without Experiential Compromise](principles/resource-efficiency.md) establece la eficiencia de recursos y la calidad de experiencia en hardware limitado como orientación activa de la Suite, sin imponer una tecnología universal.
