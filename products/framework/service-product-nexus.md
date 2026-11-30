@@ -44,6 +44,22 @@ Pregunta: **¿qué experiencia o resultado ofrece al consumidor y cómo compone 
 
 Aquí *dominio* significa un ámbito de conocimiento e información sobre un tema; no presupone adoptar Domain-Driven Design ni sus patrones estructurales.
 
+### Responsabilidad de la realización de Queries (aclaración del 2026-11-30)
+
+**El Product es propietario tanto de la consulta que consume como de los artefactos que realizan esa consulta.** Si una Query se realiza mediante una vista SQL, una vista materializada, una proyección persistida o una consulta directa autorizada, el Product conserva su definición, evolución, versión, instalación, retiro, pruebas y, cuando corresponda, migraciones. La ubicación física en la misma base de datos que un Service no transfiere esa responsabilidad.
+
+| Responsabilidad | Propietario |
+| --- | --- |
+| Hechos autoritativos, invariantes, escritura, persistencia y migraciones de los datos del Service | Service |
+| Significado de lectura del Product y realización de sus Queries (incluido DDL, mapeo y migraciones de sus vistas cuando existan) | Product |
+| Disponibilidad, secuencia de instalación, configuración autorizada de acceso y verificación de compatibilidad entre participantes | Composition / responsable del ambiente, sin apropiarse de las realizaciones |
+
+No crear, alterar, publicar ni retirar desde las migraciones de un Service vistas destinadas a las Queries de un Product. Tampoco trasladarlas a Composition por conveniencia operacional. Un esquema de lectura pertenece al Product que define la proyección, no al Service que posee los datos de origen. Esto no prohíbe una vista estrictamente interna necesaria para el comportamiento propio de un Service; su responsabilidad debe justificarse por ese comportamiento, no por necesidades representacionales de consumidores. No obliga a utilizar vistas ni a crear una base separada. No implica que todo dato privado de un Service sea legible por un Product: el acceso a hechos de origen y su compatibilidad requieren contratos y permisos explícitos de alcance mínimo, sin trasladar autoridad de escritura ni exponer secretos.
+
+Ante una representación privada que dificulte la adquisición de hechos, examinar con sus propietarios la fuente admisible y el mecanismo de adquisición; no resolver el problema trasladando automáticamente al Service el artefacto representacional del Product. Una capacidad de lectura funcional propia de un Service no equivale a la realización de una Query de producto.
+
+**Procedencia y revisión:** el 2026-11-30 Hernán corrigió expresamente esta asignación de responsabilidad tras detectar vistas de consumo creadas por migraciones de Project Service en Serviu. La decisión local del 2026-11-26 de publicar proyecciones desde Account, Identity y Project para Payment Request respondió a una dificultad de acceso a persistencia privada y ocultamiento de un codec de snapshots. Esa decisión confundió autoridad sobre los hechos con propiedad de su proyección; no constituye un precedente válido para nuevas realizaciones. Los contratos existentes y sus pruebas permanecen como evidencia histórica hasta una transferencia coordinada de ownership. No eliminar vistas, datos o permisos en ambientes compartidos sin preparar y comprobar la transición. La regla aclara la responsabilidad de Queries ya reconocida en esta propuesta; no redefine las Laws ejecutables de Framework ni prescribe un motor o un esquema universal.
+
 ### Orientación funcional y límite de extrapolación
 
 Para **servicios** se utiliza una aproximación funcional: las definiciones establecen **espacios de valores válidos** (Space); las instancias representan **puntos admisibles** (Point); las funcionalidades expresan operaciones o transformaciones sobre esos puntos, y pueden componer otras funcionalidades (Work); Grounding aporta realizaciones de capacidades y efectos frente al mundo externo. Esta descripción es una orientación de trabajo y no congela una geometría matemática formal única.
