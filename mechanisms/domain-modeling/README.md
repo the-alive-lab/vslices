@@ -6,7 +6,7 @@
 
 ## Definición
 
-**Domain Modeling** es la práctica de **comprender y representar un dominio** partiendo de cómo la organización entiende, estructura y coordina su trabajo, para luego descubrir y desarrollar realizaciones sistematizadas que conserven su significado.
+**Domain Modeling** es la práctica de **comprender y representar un dominio** mediante la exploración del significado del trabajo y de sus posibles realizaciones, preservando la continuidad semántica entre ambos. La exploración puede comenzar desde Work Semantics o System Realizations según el contexto y el conocimiento disponible.
 
 VSlices comparte la noción de *domain* asociada a Eric Evans y DDD, **no** una obligación de adoptar su metodología de modelado o su taxonomía de construcciones.
 
