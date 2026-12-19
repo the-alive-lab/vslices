@@ -28,3 +28,7 @@ Una agrupación puede atravesar distintas categorías; no es necesario decidir p
 Se puede volver a nombrar conceptos, reagruparlos, dividir burbujas o proponer otras a medida que aparezca evidencia. El [Acoplamiento](acoplamiento.md) tiene una entrada reservada para el **paso 7**; no se adelanta aquí su examen para dividir la solución.
 
 **Procedencia:** propuesta de clasificación inicial para el paso 6, a partir de la investigación de Serviu Tickets (2026-11-11). No constituye todavía una guía de procedimiento aprobada.
+
+## Refinamiento 2026-12-19
+
+Departamentos, áreas y estructuras del trabajo ofrecen burbujas candidatas. Las agrupaciones superiores pueden revelar dominios y subdominios, sin equivalencia obligatoria con la estructura organizacional o técnica. Coherencia descubre agrupaciones; cohesión examina su justificación. El acoplamiento se examina en la [organización de la solución](../usage-guide/system-realizations/05-organizacion-solucion.md).
