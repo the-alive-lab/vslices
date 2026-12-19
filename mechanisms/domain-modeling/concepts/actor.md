@@ -9,3 +9,7 @@ Una distinción como **interno/externo** puede ser útil cuando expresa la relac
 El actor se distingue del [perfil](profile.md), que describe la función o responsabilidad contextual que puede desempeñar. Un tipo de actor puede relacionarse con distintos perfiles, sin imponer una asignación uno a uno.
 
 Véase [Paso 1: reconocer actores](../usage-guide/01-reconocer-actores.md).
+
+## Refinamiento — 2026-12-19
+
+Distinguir actores por diferencias relevantes en sus posiciones contextuales. Actores organizacionalmente distintos pueden ser equivalentes en una aplicación cuando sus diferencias no afectan su participación en ella; ello no elimina las distinciones organizacionales.
