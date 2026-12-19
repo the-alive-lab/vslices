@@ -2,7 +2,7 @@
 
 **Estado:** definición conceptual candidata.
 
-Un **perfil** expresa una **unidad mínima reconocible de participación organizacional**, caracterizada por las capacidades que puede ejercer y las responsabilidades que puede asumir en el contexto que un [actor](actor.md) puede desempeñar al participar en el trabajo, especialmente en un [Work Flow](work-flow.md).
+Un **perfil** expresa una **unidad mínima reconocible de participación organizacional**, caracterizada por las capacidades que puede ejercer y las responsabilidades que puede asumir dentro de un contexto determinado. Un [actor](actor.md) puede desempeñar perfiles al participar en el trabajo.
 
 No equivale por sí solo a cargo contractual, categoría permanente de persona, identidad, cuenta, permiso o grupo técnico. Un mismo participante puede desempeñar perfiles diferentes; la compatibilidad entre perfiles y tipos de actor depende del contexto estudiado.
 
