@@ -11,3 +11,7 @@ No es una regla de pertenencia automática ni un criterio exclusivamente arquite
 **Relación:** [Cohesión](cohesion.md) es otra propiedad examinable del modelo; ambas pueden ayudar a revisar agrupaciones, sin confundirse entre sí. [Acoplamiento](acoplamiento.md) se reserva para la investigación posterior del paso 7.
 
 **Procedencia:** propuesta elaborada en la exploración del paso 6 con Serviu Tickets (2026-11-11). La [arquitectura de solución de VSlices](../../../products/framework/service-product-nexus.md) ya menciona coherencia, cohesión y acoplamiento como criterios a examinar; este archivo propone su responsabilidad en Domain Modeling, sin atribuirle retroactivamente a esa fuente esta definición.
+
+## Refinamiento — 2026-12-19
+
+Responsabilidad metodológica acordada el 2026-12-19: descubrir agrupaciones semánticamente razonables.
