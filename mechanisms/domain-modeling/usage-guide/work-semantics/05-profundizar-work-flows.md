@@ -53,8 +53,8 @@ Una representación gráfica puede ayudarnos tanto a **investigar relaciones que
 
 Distinguir los niveles que representamos:
 
-- Un [Work Coordination Diagram](../../../products/docs-standard/diagramas/work-coordination-diagram.md) puede representar **cómo se relacionan los Work Flows y perfiles** en el nivel de coordinación del trabajo.
-- Un [Work Action Diagram](../../../products/docs-standard/diagramas/work-action-diagram.md), cuando resulte pertinente, puede mostrar las **acciones, decisiones, condiciones y resultados internos** de un Work Flow, sin convertir automáticamente esos elementos en otros Work Flows ni en construcciones técnicas como `System Action`.
+- Un [Work Coordination Diagram](../../../../products/docs-standard/diagramas/work-coordination-diagram.md) puede representar **cómo se relacionan los Work Flows y perfiles** en el nivel de coordinación del trabajo.
+- Un [Work Action Diagram](../../../../products/docs-standard/diagramas/work-action-diagram.md), cuando resulte pertinente, puede mostrar las **acciones, decisiones, condiciones y resultados internos** de un Work Flow, sin convertir automáticamente esos elementos en otros Work Flows ni en construcciones técnicas como `System Action`.
 - Cuando el comportamiento interno muestra una continuación hacia **otro Work Flow**, distinguir la decisión que ocurre dentro de la acción de la **relación entre Work Flows** que corresponde al modelo del proceso. Podemos comunicar ambos aspectos sin duplicar sus autoridades conceptuales.
 
 Por ejemplo, en el estudio de solicitudes de soporte, la distinción entre los alcances **Soporte** y **Mejora** se reconoce en **Evaluar solicitud de soporte** y determina su continuación hacia otros Work Flows. En **Supervisado y cierre de soluciones**, puede resultar esclarecedor representar cuándo se registra seguimiento y cuándo corresponde cerrar, siempre que se distingan las condiciones **ya comprendidas** de las que **todavía debemos contrastar**. En **Registro y seguimiento**, un diagrama puede ayudar a distinguir el registro formal de la consulta de solicitudes propias, sin presuponer que consultar provoca otra transición del proceso.
@@ -71,7 +71,7 @@ También deberíamos poder **declarar qué desconocemos** y distinguir entre aus
 
 ## Revisión de pasos anteriores
 
-La [guía general](README.md#orden-natural-y-revisión-entre-pasos) presenta los pasos en orden natural, **no irreversible**. Profundizar una acción puede revelar evidencia para revisar:
+La [guía general](README.md#recorrido-revisable) presenta los pasos en orden natural, **no irreversible**. Profundizar una acción puede revelar evidencia para revisar:
 
 - El [paso 2](02-reconocer-procesos.md), si una acción antes considerada interna merece reconocerse como Work Flow independiente, cambia el límite del proceso o aparecen nuevas relaciones.
 - El [paso 3](03-identificar-perfiles.md), si encontramos una función organizacional relevante que no estaba reconocida.
