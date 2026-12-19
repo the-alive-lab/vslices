@@ -51,7 +51,7 @@ No hace falta haber elaborado un catálogo o documento para alcanzar esta clarid
 
 ## Ejemplo opcional de representación posterior
 
-Si posteriormente se utiliza un [Work Coordination Diagram](../../../products/docs-standard/diagramas/work-coordination-diagram.md) para expresar el trabajo conocido, **no es necesario crear más de un carril**. Un carril puede bastar para el ámbito representado, sin inventar perfiles adicionales solo para completar la visualización.
+Si posteriormente se utiliza un [Work Coordination Diagram](../../../../products/docs-standard/diagramas/work-coordination-diagram.md) para expresar el trabajo conocido, **no es necesario crear más de un carril**. Un carril puede bastar para el ámbito representado, sin inventar perfiles adicionales solo para completar la visualización.
 
 Esta posibilidad **no es un resultado exigido por el paso 1**: reconocer [actores](../../concepts/actor.md) no equivale a haber reconocido [perfiles](../../concepts/profile.md) ni [Work Flows](../../concepts/work-flow.md). Los carriles del Work Coordination Diagram corresponden a perfiles, no a tipos de actor. Por eso no se presenta aquí un diagrama de Work Flows como si ya se conocieran.
 
