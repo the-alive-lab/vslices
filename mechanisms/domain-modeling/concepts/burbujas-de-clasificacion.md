@@ -1,6 +1,6 @@
 # Burbujas de clasificación — agrupaciones conceptuales candidatas
 
-**Estado:** concepto candidato del Mecanismo de modelado de dominio (Domain Modeling), en exploración durante el paso 6 de [System Realizations](system-realizations.md).
+**Estado:** concepto candidato del Mecanismo de modelado de dominio (Domain Modeling), en exploración dentro de [System Realizations](system-realizations.md).
 
 Una **burbuja de clasificación** es una agrupación revisable de conceptos reconocidos durante la sistematización del trabajo. Permite proponer y examinar maneras de organizarlos sin convertir la agrupación, por sí sola, en un módulo, una capa arquitectónica, una frontera de servicio o una unidad de despliegue.
 
@@ -25,6 +25,10 @@ Una agrupación puede atravesar distintas categorías; no es necesario decidir p
 - [Coherencia](coherencia.md): examinar qué significado o propósito vuelve razonable la agrupación.
 - [Cohesión](cohesion.md): examinar qué relaciones, responsabilidades y razones de cambio justifican tratar conjuntamente esos conceptos.
 
-Se puede volver a nombrar conceptos, reagruparlos, dividir burbujas o proponer otras a medida que aparezca evidencia. El [Acoplamiento](acoplamiento.md) tiene una entrada reservada para el **paso 7**; no se adelanta aquí su examen para dividir la solución.
+Se puede volver a nombrar conceptos, reagruparlos, dividir burbujas o proponer otras a medida que aparezca evidencia. El [Acoplamiento](acoplamiento.md) se examina al organizar la solución.
 
 **Procedencia:** propuesta de clasificación inicial para el paso 6, a partir de la investigación de Serviu Tickets (2026-11-11). No constituye todavía una guía de procedimiento aprobada.
+
+## Refinamiento 2026-12-19
+
+Departamentos, áreas y estructuras del trabajo ofrecen burbujas candidatas. Las agrupaciones superiores pueden revelar dominios y subdominios, sin equivalencia obligatoria con la estructura organizacional o técnica. Coherencia descubre agrupaciones; cohesión examina su justificación. El acoplamiento se examina en la [organización de la solución](../usage-guide/system-realizations/05-organizacion-solucion.md).

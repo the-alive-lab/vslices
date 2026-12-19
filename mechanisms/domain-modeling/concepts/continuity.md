@@ -61,3 +61,5 @@ Como caso de referencia, un Producto/BFF puede coordinar un System Process y los
 Un [System Process](system-process.md) no es automáticamente una instancia persistida de proceso gestionada por un orquestador; la definición, estados, reglas, transiciones e historia de esas instancias conservan su propia investigación pendiente.
 
 Los diagramas, carriles y artefactos documentales representan el conocimiento desde una decisión de visualización, sin definir su semántica ni transferir la autoridad sobre ella.
+
+La exploración también puede comenzar desde una intención de sistema. Preservar precondiciones externas y postcondiciones que habilitan trabajo posterior. Los divisores de significado y la profundización de System Process, System Action y System Step permanecen abiertos.

@@ -24,13 +24,13 @@ Este índice dirige a las **definiciones conceptuales** utilizadas por [Domain M
 
 - [Coherencia](coherencia.md): compatibilidad de significado, propósito y relaciones entre conceptos.
 - [Cohesión](cohesion.md): relaciones que justifican considerar conceptos conjuntamente, incluidas razones de cambio compartidas.
-- [Acoplamiento](acoplamiento.md): entrada reservada para su elaboración en el paso 7; no definido operativamente todavía.
+- [Acoplamiento](acoplamiento.md): dependencias y consecuencias de separar, unir o mantener responsabilidades.
 
-Estas entradas son candidatas y conservan alcances distintos. Coherencia y cohesión se examinan inicialmente en el paso 6; no anticipar el análisis del acoplamiento.
+Estas entradas son candidatas y conservan alcances distintos. Coherencia y cohesión orientan agrupaciones; acoplamiento orienta decisiones de organización.
 
 ## Clasificación durante la sistematización
 
-- [Burbujas de clasificación](burbujas-de-clasificacion.md): agrupaciones conceptuales revisables; **Space, Feature y Capability** son las tres burbujas iniciales aportadas por VSlices en el paso 6, sin constituir capas obligatorias.
+- [Burbujas de clasificación](burbujas-de-clasificacion.md): agrupaciones conceptuales revisables; **Space, Feature y Capability** son las tres burbujas iniciales aportadas por VSlices durante el descubrimiento, sin constituir capas obligatorias.
 
 ## Realización sistematizada
 

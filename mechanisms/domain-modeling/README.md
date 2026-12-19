@@ -1,12 +1,12 @@
 # Domain Modeling — modelado de dominio
 
-**Estado:** mecanismo candidato (revisión conceptual del 2026-11-10).  
+**Estado:** mecanismo candidato (revisión conceptual del 2026-12-19).  
 **Responsabilidad conceptual:** VSlices Suite; los conceptos técnicos utilizados conservan sus autoridades específicas.  
 **Procedencia:** evolución de `Action Flow → Work Modeling → Domain Modeling`, a partir de la discusión y el modelado de procesos organizacionales de Serviu. La trayectoria permanece reconstruible en Git y en [Action Flow](../action-flow.md), [Work Modeling](../work-modeling.md) y la versión histórica de este archivo.
 
 ## Definición
 
-**Domain Modeling** es la práctica de **comprender y representar un dominio** partiendo de cómo la organización entiende, estructura y coordina su trabajo, para luego descubrir y desarrollar realizaciones sistematizadas que conserven su significado.
+**Domain Modeling** es la práctica de **comprender y representar un dominio** mediante la exploración del significado del trabajo y de sus posibles realizaciones, preservando la continuidad semántica entre ambos. La exploración puede comenzar desde Work Semantics o System Realizations según el contexto y el conocimiento disponible.
 
 VSlices comparte la noción de *domain* asociada a Eric Evans y DDD, **no** una obligación de adoptar su metodología de modelado o su taxonomía de construcciones.
 
@@ -39,11 +39,8 @@ Este principio es coherente con la distinción entre Domain, Domain Knowledge y 
 ## Documentación
 
 - [Conceptos](concepts/README.md): definiciones propietarias de los conceptos del mecanismo, sus relaciones y límites.
-- [Guía de uso](usage-guide/README.md): recorrido inicial de modelado de Work Semantics.
-  - [Paso 1 — Reconocer actores](usage-guide/01-reconocer-actores.md).
-  - [Paso 2 — Reconocer procesos semánticos de trabajo](usage-guide/02-reconocer-procesos.md).
-  - [Paso 3 — Reconocer perfiles organizacionales](usage-guide/03-identificar-perfiles.md).
-  - [Paso 4 — Relacionar perfiles con Work Flows](usage-guide/04-relacionar-perfiles-con-work-flows.md).
-  - [Paso 5 — Profundizar los Work Flows](usage-guide/05-profundizar-work-flows.md).
+- [Guía de uso](usage-guide/README.md).
+  - [Work Semantics](usage-guide/work-semantics/README.md).
+  - [System Realizations](usage-guide/system-realizations/README.md).
 
 Las definiciones particulares pertenecen a **concepts/**; este README expresa únicamente el mecanismo, su propósito y las rutas de consulta. Los contratos de Spaces, Features y otras construcciones permanecen bajo [VSlices Framework](../../products/framework/README.md).
