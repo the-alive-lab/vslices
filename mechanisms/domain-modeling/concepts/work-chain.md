@@ -2,7 +2,7 @@
 
 **Estado:** nivel candidato de Work Semantics.
 
-Una **Work Chain** es una **cadena reconocible de producción o prestación de servicios**, que puede atravesar áreas, departamentos y responsabilidades de la organización.
+Una **Work Chain** es una **unidad reconocible de producción o prestación de servicios**, que puede atravesar áreas, departamentos y responsabilidades de la organización.
 
 Da contexto a los [Work Processes](work-process.md) que contribuyen a esa producción; no requiere por definición un flujo técnico, una aplicación o una secuencia única.
 
