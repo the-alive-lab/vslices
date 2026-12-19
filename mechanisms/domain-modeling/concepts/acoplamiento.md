@@ -1,11 +1,9 @@
-# Acoplamiento — entrada reservada
+# Acoplamiento — propiedad del modelo y la solución
 
-**Estado:** concepto reconocido; **elaboración pendiente del paso 7** del Mecanismo de modelado de dominio (Domain Modeling).
+**Estado:** definición candidata acordada el 2026-12-19 por Hernán y Limen; pendiente de contraste mediante casos reales.
 
-El **acoplamiento** se ha señalado para una exploración posterior centrada en **cómo dividir la solución considerando las necesidades del software**.
+El acoplamiento permite examinar las dependencias entre responsabilidades y las consecuencias de **separarlas, unirlas o mantenerlas**. No exige minimizar toda dependencia ni confunde dependencia semántica con mecanismo técnico.
 
-**Límite deliberado:** esta entrada no establece todavía una definición propietaria, propiedades operativas, criterios de evaluación, tipos, métricas, reglas para dividir módulos o procedimientos del paso 7. Tampoco traslada retrospectivamente esas decisiones al paso 6.
+El contexto motiva la revisión de la organización; la coherencia descubre agrupaciones, la cohesión examina su justificación y el acoplamiento permite evaluar las alternativas de organización. El monolito modular es la referencia conceptual inicial, no una implementación previa obligatoria.
 
-En el paso 6 se examinan inicialmente [Coherencia](coherencia.md) y [Cohesión](cohesion.md) como propiedades del modelo al nombrar y agrupar conceptos; la responsabilidad concreta del acoplamiento deberá elaborarse con evidencia al llegar al paso 7.
-
-**Procedencia:** decisión de alcance tomada durante la exploración de Serviu Tickets (2026-11-11). La [arquitectura de solución de VSlices](../../../products/framework/service-product-nexus.md) menciona acoplamiento junto con coherencia y cohesión, pero esa mención no constituye una definición del procedimiento del paso 7.
+**Trayectoria:** la entrada del 2026-11-11 reservaba esta definición para el paso 7; la revisión actual desarrolla esa responsabilidad sin atribuirla retrospectivamente a la fuente anterior.
