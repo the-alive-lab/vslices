@@ -103,3 +103,7 @@ El carril provisional no debe confundirse con un [perfil](../concepts/profile.md
 ## Evidencia de referencia
 
 [Work Process «Gestión de solicitud de soporte» en Serviu](https://github.com/atom-dev-serviu/documentation/blob/main/organization/tickets/management-process.md). Su proceso concreto no se reproduce aquí ni se convierte en patrón obligatorio.
+
+## Refinamiento 2026-12-19
+
+Work Flow es unidad mínima semántica de trabajo; Work Process es unidad mínima reconocible de trabajo coordinado dentro de una Work Chain. Reconocer pertenencia a áreas y departamentos, diferenciándola de participación y composición. No imponer cardinalidades ni completar organigramas.
