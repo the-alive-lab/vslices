@@ -1,9 +1,3 @@
-# Relacionar perfiles con Work Flows
+# Ruta de compatibilidad
 
-Reconocer qué perfiles organizacionales pueden ejecutar cada Work Flow. La relación puede ser muchos a muchos; no implica autorización técnica ni que cualquier participante pueda actuar en cualquier circunstancia.
-
-Si explicar cómo participa cada perfil revela acciones con significado independiente, revisar la granularidad del Work Flow y del perfil. No dividir automáticamente la colaboración conjunta. Conservar asignaciones sustentadas, candidatas y desconocidas; no inventar ejecutores.
-
-Claridad esperada: reconocer perfiles ejecutores y límites del conocimiento, sin exigir categorías adicionales de participación. La profundización interna corresponde al paso 5.
-
-[Guía](README.md). La orientación anterior, más amplia, permanece en Git; revisión acordada el 2026-12-19.
+La guía vigente se encuentra en [Work Semantics](work-semantics/04-relacionar-perfiles-con-work-flows.md). Esta ruta se conserva para referencias existentes; el conocimiento anterior permanece en Git.
