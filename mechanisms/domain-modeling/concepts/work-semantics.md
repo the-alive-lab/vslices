@@ -8,4 +8,4 @@ La **organización** es el contexto/sujeto que reconoce y organiza ese trabajo; 
 
 Se articula por ahora mediante [Work Chain](work-chain.md), [Work Process](work-process.md) y [Work Flow](work-flow.md). Su sistematización puede orientar [System Realizations](system-realizations.md), y las observaciones de realización pueden llevar a revisarla.
 
-Véase la [guía de uso](../usage-guide/README.md).
+Véase la [guía de uso](../usage-guide/work-semantics/README.md).
