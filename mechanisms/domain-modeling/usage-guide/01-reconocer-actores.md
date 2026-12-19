@@ -62,3 +62,7 @@ Esta posibilidad **no es un resultado exigido por el paso 1**: reconocer [actore
 ## Evidencia de referencia
 
 [Actores en la documentación de Serviu](https://github.com/atom-dev-serviu/documentation/blob/main/actors/README.md). El ejemplo informa la guía, pero no obliga a copiar su clasificación para otros contextos.
+
+## Refinamiento 2026-12-19
+
+Examinar equivalencia contextual de actores; distinguir diferencias relevantes para el trabajo y para la aplicación sin eliminar conocimiento organizacional.
