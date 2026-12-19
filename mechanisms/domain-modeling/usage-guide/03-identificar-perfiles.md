@@ -54,3 +54,7 @@ El [paso 4](04-relacionar-perfiles-con-work-flows.md) relaciona los perfiles rec
 ## Evidencia de referencia
 
 [Perfiles de la ticketera de Serviu](https://github.com/atom-dev-serviu/documentation/blob/main/organization/tickets/profiles/README.md). Las asignaciones y el alcance de esos [perfiles](../concepts/profile.md) pertenecen a su contexto, no se generalizan a todo Domain Modeling.
+
+## Refinamiento 2026-12-19
+
+Reconocer capacidades y responsabilidades como criterios de identidad; distinguir perfiles irreducibles de composiciones de perfiles existentes. La pertenencia organizacional corresponde al participante.
