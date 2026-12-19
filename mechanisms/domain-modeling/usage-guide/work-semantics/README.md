@@ -1,14 +1,14 @@
 # Guía de modelado de [Work Semantics](../../concepts/work-semantics.md)
 
-**Estado:** guía de uso candidata — 2026-11-10; primeros cinco pasos elaborados; sistematización posterior pendiente.  
+**Estado:** guía de uso candidata — revisión 2026-12-19; cinco responsabilidades elaboradas.  
 **Mecanismo propietario de la orientación:** [Domain Modeling](../../README.md).  
 **Alcance:** comprender cómo una organización reconoce, organiza y coordina su trabajo, sin exigir que preceda a System Realizations. No es un estándar universal de diagramas ni un contrato de Framework.
 
 ## Propósito
 
-Orientar el inicio de Domain Modeling mediante **[Work Semantics](../../concepts/work-semantics.md)**, sin confundir procesos con estados del software, [actores](../../concepts/actor.md) con cuentas o [perfiles](../../concepts/profile.md) con permisos.
+Orientar la exploración de Domain Modeling mediante **[Work Semantics](../../concepts/work-semantics.md)**, sin confundir procesos con estados del software, [actores](../../concepts/actor.md) con cuentas o [perfiles](../../concepts/profile.md) con permisos.
 
-El primer movimiento no es diseñar funcionalidades de sistema: es **reconocer quiénes participan en el trabajo, qué procesos semánticos reconoce la organización y qué [perfiles](../../concepts/profile.md) realizan sus acciones**.
+La responsabilidad de este recorrido es **reconocer quiénes participan en el trabajo, qué procesos semánticos reconoce la organización y qué [perfiles](../../concepts/profile.md) realizan sus acciones**.
 
 ## Recorrido inicial de modelado
 
