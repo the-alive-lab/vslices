@@ -2,8 +2,8 @@
   "schemaVersion": "1.0.0",
   "id": "agente-vslices",
   "contextId": "agente-vslices",
-  "revision": 2,
-  "previousRevision": 1,
+  "revision": 3,
+  "previousRevision": 2,
   "activity": {
     "id": "activity",
     "phase": "exploring"
@@ -1252,16 +1252,34 @@
       "title": "Realización",
       "summary": {
         "id": "T5-summary",
-        "text": "",
-        "citations": [],
-        "history": []
+        "text": "Definición independiente de skills, distribuida inicialmente en vslices/agent-skills, con adaptaciones por harness. Dependencias explícitas sin duplicación ni activación obligatoria; criterios interpretables y mecanismos deterministas pertinentes. Realización mínima utilizable y evolutiva. No requiere harness propio, supervisor ni skill de orquestación inicial.",
+        "citations": [
+          "T5-Q1",
+          "T5-Q2",
+          "T5-Q3",
+          "T5-Q4",
+          "T5-Q5",
+          "T5-Q6"
+        ],
+        "history": [
+          {
+            "field": "text",
+            "before": "",
+            "actor": "Limen",
+            "reason": "Consolidación y consecuencia aprobadas explícitamente",
+            "approval": {
+              "by": "Hernán",
+              "reference": "Apruebo la consolidación de T5 y su consecuencia."
+            }
+          }
+        ]
       },
       "questions": [
         {
           "id": "T5-Q1",
           "text": "Representación del agente",
           "history": [],
-          "currentAnswerId": null,
+          "currentAnswerId": "T5-Q1-B",
           "answers": [
             {
               "id": "T5-Q1-A",
@@ -1277,7 +1295,7 @@
             },
             {
               "id": "T5-Q1-B",
-              "state": "Pending",
+              "state": "Answered",
               "effect": "answersQuestion",
               "text": "Definición independiente de agente con proyecciones específicas por harness.",
               "author": "Limen (propuesta)",
@@ -1285,7 +1303,18 @@
               "citations": [
                 "conversation"
               ],
-              "history": []
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Confirmación explícita posterior de suficiencia",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "declaro suficientes el resto c:"
+                  }
+                }
+              ]
             },
             {
               "id": "T5-Q1-C",
@@ -1305,7 +1334,7 @@
           "id": "T5-Q2",
           "text": "Distribución",
           "history": [],
-          "currentAnswerId": null,
+          "currentAnswerId": "T5-Q2-B",
           "answers": [
             {
               "id": "T5-Q2-A",
@@ -1321,7 +1350,7 @@
             },
             {
               "id": "T5-Q2-B",
-              "state": "Pending",
+              "state": "Answered",
               "effect": "answersQuestion",
               "text": "Dentro de vslices/agent-skills, distinguiendo agentes de skills.",
               "author": "Limen (propuesta)",
@@ -1329,7 +1358,18 @@
               "citations": [
                 "conversation"
               ],
-              "history": []
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Confirmación explícita posterior de suficiencia",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "declaro suficientes el resto c:"
+                  }
+                }
+              ]
             },
             {
               "id": "T5-Q2-C",
@@ -1349,7 +1389,7 @@
           "id": "T5-Q3",
           "text": "Dependencias",
           "history": [],
-          "currentAnswerId": null,
+          "currentAnswerId": "T5-Q3-B",
           "answers": [
             {
               "id": "T5-Q3-A",
@@ -1365,7 +1405,7 @@
             },
             {
               "id": "T5-Q3-B",
-              "state": "Pending",
+              "state": "Answered",
               "effect": "answersQuestion",
               "text": "Referencias y dependencias explícitas, con descubrimiento contextual de capacidades.",
               "author": "Limen (propuesta)",
@@ -1373,7 +1413,18 @@
               "citations": [
                 "conversation"
               ],
-              "history": []
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Confirmación explícita posterior de suficiencia",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "declaro suficientes el resto c:"
+                  }
+                }
+              ]
             },
             {
               "id": "T5-Q3-C",
@@ -1393,7 +1444,7 @@
           "id": "T5-Q4",
           "text": "Compatibilidad",
           "history": [],
-          "currentAnswerId": null,
+          "currentAnswerId": "T5-Q4-B",
           "answers": [
             {
               "id": "T5-Q4-A",
@@ -1409,7 +1460,7 @@
             },
             {
               "id": "T5-Q4-B",
-              "state": "Pending",
+              "state": "Answered",
               "effect": "answersQuestion",
               "text": "Definición común y adaptaciones específicas según capacidades del entorno.",
               "author": "Limen (propuesta)",
@@ -1417,7 +1468,18 @@
               "citations": [
                 "conversation"
               ],
-              "history": []
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Confirmación explícita posterior de suficiencia",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "declaro suficientes el resto c:"
+                  }
+                }
+              ]
             },
             {
               "id": "T5-Q4-C",
@@ -1437,7 +1499,7 @@
           "id": "T5-Q5",
           "text": "Mecanismos de orientación",
           "history": [],
-          "currentAnswerId": null,
+          "currentAnswerId": "T5-Q5-B",
           "answers": [
             {
               "id": "T5-Q5-A",
@@ -1453,7 +1515,7 @@
             },
             {
               "id": "T5-Q5-B",
-              "state": "Pending",
+              "state": "Answered",
               "effect": "answersQuestion",
               "text": "Criterios interpretables apoyados por herramientas deterministas cuando corresponda.",
               "author": "Limen (propuesta)",
@@ -1461,7 +1523,18 @@
               "citations": [
                 "conversation"
               ],
-              "history": []
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Confirmación explícita posterior de suficiencia",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "declaro suficientes el resto c:"
+                  }
+                }
+              ]
             },
             {
               "id": "T5-Q5-C",
@@ -1481,7 +1554,7 @@
           "id": "T5-Q6",
           "text": "Estrategia de implementación",
           "history": [],
-          "currentAnswerId": null,
+          "currentAnswerId": "T5-Q6-B",
           "answers": [
             {
               "id": "T5-Q6-A",
@@ -1497,7 +1570,7 @@
             },
             {
               "id": "T5-Q6-B",
-              "state": "Pending",
+              "state": "Answered",
               "effect": "answersQuestion",
               "text": "Versión mínima utilizable ampliada ante limitaciones observadas.",
               "author": "Limen (propuesta)",
@@ -1505,7 +1578,18 @@
               "citations": [
                 "conversation"
               ],
-              "history": []
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Confirmación explícita posterior de suficiencia",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "declaro suficientes el resto c:"
+                  }
+                }
+              ]
             },
             {
               "id": "T5-Q6-C",
@@ -1529,16 +1613,34 @@
       "title": "Evaluación",
       "summary": {
         "id": "T6-summary",
-        "text": "",
-        "citations": [],
-        "history": []
+        "text": "Evaluación por pertinencia, responsabilidad, autonomía y continuidad; escenarios controlados y reales, comparación con y sin definición, comprobaciones deterministas y semánticas diferenciadas, calidad, errores, tiempo, cómputo e intervención humana. Madurez mediante evidencia observable; instalación o CI verde no bastan.",
+        "citations": [
+          "T6-Q1",
+          "T6-Q2",
+          "T6-Q3",
+          "T6-Q4",
+          "T6-Q5",
+          "T6-Q6"
+        ],
+        "history": [
+          {
+            "field": "text",
+            "before": "",
+            "actor": "Limen",
+            "reason": "Consolidación y consecuencia aprobadas explícitamente",
+            "approval": {
+              "by": "Hernán",
+              "reference": "Apruebo la consolidación de T6 y su consecuencia."
+            }
+          }
+        ]
       },
       "questions": [
         {
           "id": "T6-Q1",
           "text": "Objeto de evaluación",
           "history": [],
-          "currentAnswerId": null,
+          "currentAnswerId": "T6-Q1-B",
           "answers": [
             {
               "id": "T6-Q1-A",
@@ -1554,7 +1656,7 @@
             },
             {
               "id": "T6-Q1-B",
-              "state": "Pending",
+              "state": "Answered",
               "effect": "answersQuestion",
               "text": "Pertinencia, responsabilidad, autonomía y continuidad de contribuciones.",
               "author": "Limen (propuesta)",
@@ -1562,7 +1664,18 @@
               "citations": [
                 "conversation"
               ],
-              "history": []
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Confirmación explícita posterior de suficiencia",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "declaro suficientes el resto c:"
+                  }
+                }
+              ]
             },
             {
               "id": "T6-Q1-C",
@@ -1582,7 +1695,7 @@
           "id": "T6-Q2",
           "text": "Escenarios de evaluación",
           "history": [],
-          "currentAnswerId": null,
+          "currentAnswerId": "T6-Q2-B",
           "answers": [
             {
               "id": "T6-Q2-A",
@@ -1598,7 +1711,7 @@
             },
             {
               "id": "T6-Q2-B",
-              "state": "Pending",
+              "state": "Answered",
               "effect": "answersQuestion",
               "text": "Escenarios controlados y esfuerzos reales, inicialmente Vitae y SERVIU.",
               "author": "Limen (propuesta)",
@@ -1606,7 +1719,18 @@
               "citations": [
                 "conversation"
               ],
-              "history": []
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Confirmación explícita posterior de suficiencia",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "declaro suficientes el resto c:"
+                  }
+                }
+              ]
             },
             {
               "id": "T6-Q2-C",
@@ -1626,7 +1750,7 @@
           "id": "T6-Q3",
           "text": "Comparación",
           "history": [],
-          "currentAnswerId": null,
+          "currentAnswerId": "T6-Q3-B",
           "answers": [
             {
               "id": "T6-Q3-A",
@@ -1642,7 +1766,7 @@
             },
             {
               "id": "T6-Q3-B",
-              "state": "Pending",
+              "state": "Answered",
               "effect": "answersQuestion",
               "text": "Ejecuciones equivalentes con y sin definición del agente, controlando condiciones pertinentes.",
               "author": "Limen (propuesta)",
@@ -1650,7 +1774,18 @@
               "citations": [
                 "conversation"
               ],
-              "history": []
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Confirmación explícita posterior de suficiencia",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "declaro suficientes el resto c:"
+                  }
+                }
+              ]
             },
             {
               "id": "T6-Q3-C",
@@ -1670,7 +1805,7 @@
           "id": "T6-Q4",
           "text": "Criterios de evaluación",
           "history": [],
-          "currentAnswerId": null,
+          "currentAnswerId": "T6-Q4-B",
           "answers": [
             {
               "id": "T6-Q4-A",
@@ -1686,7 +1821,7 @@
             },
             {
               "id": "T6-Q4-B",
-              "state": "Pending",
+              "state": "Answered",
               "effect": "answersQuestion",
               "text": "Comprobaciones deterministas y evaluación semántica diferenciadas, conservando evidencia por criterio.",
               "author": "Limen (propuesta)",
@@ -1694,7 +1829,18 @@
               "citations": [
                 "conversation"
               ],
-              "history": []
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Confirmación explícita posterior de suficiencia",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "declaro suficientes el resto c:"
+                  }
+                }
+              ]
             },
             {
               "id": "T6-Q4-C",
@@ -1714,7 +1860,7 @@
           "id": "T6-Q5",
           "text": "Eficiencia",
           "history": [],
-          "currentAnswerId": null,
+          "currentAnswerId": "T6-Q5-B",
           "answers": [
             {
               "id": "T6-Q5-A",
@@ -1730,7 +1876,7 @@
             },
             {
               "id": "T6-Q5-B",
-              "state": "Pending",
+              "state": "Answered",
               "effect": "answersQuestion",
               "text": "Tiempo y cómputo como dimensiones explícitas junto con calidad, errores y esfuerzo humano.",
               "author": "Limen (propuesta)",
@@ -1738,7 +1884,18 @@
               "citations": [
                 "conversation"
               ],
-              "history": []
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Confirmación explícita posterior de suficiencia",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "declaro suficientes el resto c:"
+                  }
+                }
+              ]
             },
             {
               "id": "T6-Q5-C",
@@ -1758,7 +1915,7 @@
           "id": "T6-Q6",
           "text": "Madurez y evolución",
           "history": [],
-          "currentAnswerId": null,
+          "currentAnswerId": "T6-Q6-B",
           "answers": [
             {
               "id": "T6-Q6-A",
@@ -1774,7 +1931,7 @@
             },
             {
               "id": "T6-Q6-B",
-              "state": "Pending",
+              "state": "Answered",
               "effect": "answersQuestion",
               "text": "Evidencia suficiente de comportamiento pertinente en escenarios previstos, manteniendo abiertas limitaciones.",
               "author": "Limen (propuesta)",
@@ -1782,7 +1939,18 @@
               "citations": [
                 "conversation"
               ],
-              "history": []
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Confirmación explícita posterior de suficiencia",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "declaro suficientes el resto c:"
+                  }
+                }
+              ]
             },
             {
               "id": "T6-Q6-C",
@@ -1834,6 +2002,45 @@
       "metadata": {
         "actor": "Limen",
         "reason": "Reconstrucción retrospectiva condensada de 32 preguntas y decisiones; T5/T6 pendientes de suficiencia y consolidación."
+      }
+    },
+    {
+      "id": "reconstruction-3",
+      "revision": 3,
+      "type": "manualUpdate",
+      "targetIds": [
+        "T5",
+        "T5-summary",
+        "T5-Q1",
+        "T5-Q1-B",
+        "T5-Q2",
+        "T5-Q2-B",
+        "T5-Q3",
+        "T5-Q3-B",
+        "T5-Q4",
+        "T5-Q4-B",
+        "T5-Q5",
+        "T5-Q5-B",
+        "T5-Q6",
+        "T5-Q6-B",
+        "T6",
+        "T6-summary",
+        "T6-Q1",
+        "T6-Q1-B",
+        "T6-Q2",
+        "T6-Q2-B",
+        "T6-Q3",
+        "T6-Q3-B",
+        "T6-Q4",
+        "T6-Q4-B",
+        "T6-Q5",
+        "T6-Q5-B",
+        "T6-Q6",
+        "T6-Q6-B"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Incorporación retrospectiva de suficiencia y consolidaciones T5/T6 aprobadas; exploración abierta."
       }
     }
   ],
