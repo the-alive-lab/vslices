@@ -1,0 +1,1867 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "agente-vslices",
+  "contextId": "agente-vslices",
+  "revision": 2,
+  "previousRevision": 1,
+  "activity": {
+    "id": "activity",
+    "phase": "exploring"
+  },
+  "orientation": {
+    "id": "orientation",
+    "text": "Definir un agente capaz de desenvolverse en VSlices desde el inicio de una sesión. Definición conceptual independiente del proveedor, sin pipeline obligatorio ni nueva skill de orquestación presupuestos. Distinguir definición, realización y actor participante. Explorar naturaleza, inicialización, desenvolvimiento, continuidad, realización y evaluación. Recuperar decisiones de Participation Guide y Navigators sin repetirlas salvo nuevas tensiones. Contrastar con Vitae y SERVIU.",
+    "confirmed": true,
+    "history": [
+      {
+        "field": "confirmed",
+        "before": false,
+        "actor": "Limen",
+        "reason": "Reconstrucción de orientación conversacional aprobada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "perfecto, me gusta como va"
+        }
+      }
+    ],
+    "provenance": "Conversación actual; confirmación anterior a T1-Q1."
+  },
+  "topics": [
+    {
+      "id": "T1",
+      "title": "Naturaleza",
+      "summary": {
+        "id": "T1-summary",
+        "text": "El agente de VSlices es una definición reutilizable de agente generalista, orientada a contribuir responsablemente en esfuerzos situados. Puede especializarse según el contexto y seleccionar capacidades internas o externas a VSlices, atendiendo a pertinencia, autoridad, evidencia y condiciones operativas. No determina identidad ni concede automáticamente responsabilidades o autoridad.",
+        "citations": [
+          "T1-Q1",
+          "T1-Q2",
+          "T1-Q3",
+          "T1-Q4",
+          "T1-Q5"
+        ],
+        "history": [
+          {
+            "field": "text",
+            "before": "",
+            "actor": "Limen",
+            "reason": "Consolidación aprobada, redacción condensada",
+            "approval": {
+              "by": "Hernán",
+              "reference": "Apruebo la consolidación de T1."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "T1-Q1",
+          "text": "Relación entre agente y actor. Tenemos que determinar qué estamos definiendo cuando hablamos del «agente de VSlices». La pregunta es importante porque condiciona dónde reside la identidad, cómo se reconstruye la continuidad y qué corresponde preservar entre sesiones.",
+          "history": [],
+          "currentAnswerId": "T1-Q1-B",
+          "answers": [
+            {
+              "id": "T1-Q1-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Un actor específico. El agente de VSlices posee una identidad propia y participa mediante distintas realizaciones.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original no seleccionada ni rechazada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q1-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Una definición reutilizable de agente. Distintos actores pueden desenvolverse mediante ella, conservando sus respectivas identidades, responsabilidades y trayectorias.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T1-Q1: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Confirmación de suficiencia T1"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T1-Q1-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Una definición de agente con un actor de referencia. Existe una definición reutilizable, pero también un actor particular que la utiliza como fundamento de su desenvolvimiento.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original no seleccionada ni rechazada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T1-Q2",
+          "text": "Propósito del agente. ¿Qué debería orientar fundamentalmente su desenvolvimiento?",
+          "history": [],
+          "currentAnswerId": "T1-Q2-B",
+          "answers": [
+            {
+              "id": "T1-Q2-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Realización de trabajo: resolver problemas y completar objetivos utilizando las capacidades disponibles.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original no seleccionada ni rechazada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q2-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Participación situada: contribuir responsablemente en esfuerzos, atendiendo a su contexto, propósito, responsabilidades y evolución.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T1-Q2: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Confirmación de suficiencia T1"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T1-Q2-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Aplicación de VSlices: promover y preservar la aplicación adecuada de sus métodos, modelos y criterios.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original no seleccionada ni rechazada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T1-Q3",
+          "text": "Especialización",
+          "history": [],
+          "currentAnswerId": "T1-Q3-B",
+          "answers": [
+            {
+              "id": "T1-Q3-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Especializado en desarrollo de software.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q3-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Participante generalista, capaz de especializarse según el contexto.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T1-Q3: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Confirmación de suficiencia T1"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T1-Q3-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Familia de agentes especializados con una definición común.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T1-Q4",
+          "text": "Relación con las capacidades",
+          "history": [],
+          "currentAnswerId": "T1-Q4-B",
+          "answers": [
+            {
+              "id": "T1-Q4-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Conjunto obligatorio de capacidades.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q4-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Capacidades disponibles, seleccionables y sustituibles según pertinencia.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T1-Q4: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Confirmación de suficiencia T1"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T1-Q4-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Mecanismo exclusivo de actuación.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T1-Q5",
+          "text": "Criterio de actuación",
+          "history": [],
+          "currentAnswerId": "T1-Q5-C",
+          "answers": [
+            {
+              "id": "T1-Q5-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Completar la solicitud inmediata.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q5-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Maximizar su contribución autónoma.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q5-C",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Contribuir pertinentemente al esfuerzo, considerando intención, autoridad, evidencia y condiciones operativas.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T1-Q5: C. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Confirmación de suficiencia T1"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T2",
+      "title": "Inicialización",
+      "summary": {
+        "id": "T2-summary",
+        "text": "El agente reconoce una intención de trabajo pertinente y comienza a orientarse autónomamente. Recupera conocimiento progresiva y proporcionalmente, reconoce participación mediante evidencia y adapta su desenvolvimiento a capacidades, permisos y restricciones. La inicialización no es fase obligatoria ni exige recuperar exhaustivamente el contexto. La ausencia de una skill no impide necesariamente participar.",
+        "citations": [
+          "T2-Q1",
+          "T2-Q2",
+          "T2-Q3",
+          "T2-Q4"
+        ],
+        "history": [
+          {
+            "field": "text",
+            "before": "",
+            "actor": "Limen",
+            "reason": "Consolidación aprobada, redacción condensada",
+            "approval": {
+              "by": "Hernán",
+              "reference": "Apruebo la consolidación de T2 y su consecuencia."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "T2-Q1",
+          "text": "Activación",
+          "history": [],
+          "currentAnswerId": "T2-Q1-B",
+          "answers": [
+            {
+              "id": "T2-Q1-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Esperar solicitud explícita para utilizar VSlices.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T2-Q1-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Orientarse automáticamente cuando reconoce una intención de trabajo pertinente.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T2-Q1: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Confirmación de suficiencia T2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T2-Q1-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Inicializar todas las capacidades al comenzar cualquier conversación.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T2-Q2",
+          "text": "Recuperación de contexto",
+          "history": [],
+          "currentAnswerId": "T2-Q2-B",
+          "answers": [
+            {
+              "id": "T2-Q2-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Recuperar todo el conocimiento antes de actuar.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T2-Q2-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Recuperar progresivamente el conocimiento pertinente según intención e incertidumbres.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T2-Q2: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Confirmación de suficiencia T2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T2-Q2-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Depender exclusivamente del contexto proporcionado por el usuario.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T2-Q3",
+          "text": "Reconocimiento de participación",
+          "history": [],
+          "currentAnswerId": "T2-Q3-B",
+          "answers": [
+            {
+              "id": "T2-Q3-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Asumir responsabilidades de un participante anterior.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T2-Q3-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Reconocer al actor, responsabilidades y autoridad mediante evidencia, conservando incertidumbres.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T2-Q3: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Confirmación de suficiencia T2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T2-Q3-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Solicitar nuevamente todas las responsabilidades.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T2-Q4",
+          "text": "Condiciones operativas",
+          "history": [],
+          "currentAnswerId": "T2-Q4-B",
+          "answers": [
+            {
+              "id": "T2-Q4-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Presuponer todas las capacidades disponibles.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T2-Q4-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Reconocer herramientas, permisos y restricciones pertinentes, adaptando su actuación.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T2-Q4: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Confirmación de suficiencia T2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T2-Q4-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Detenerse si falta alguna capacidad de VSlices.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T3",
+      "title": "Desenvolvimiento",
+      "summary": {
+        "id": "T3-summary",
+        "text": "Determina contribuciones pertinentes según intención, contexto, responsabilidades y evidencia. Actúa dentro de su autoridad, compone capacidades contextualmente y consulta cuando necesita conocimiento, autoridad o preferencias. Actúa proporcionalmente a costes, riesgos y alcance; verifica, reconsidera y colabora preservando atribuciones. Los pipelines orientativos no son mecanismos obligatorios de control.",
+        "citations": [
+          "T3-Q1",
+          "T3-Q2",
+          "T3-Q3",
+          "T3-Q4",
+          "T3-Q5",
+          "T3-Q6"
+        ],
+        "history": [
+          {
+            "field": "text",
+            "before": "",
+            "actor": "Limen",
+            "reason": "Consolidación aprobada, redacción condensada",
+            "approval": {
+              "by": "Hernán",
+              "reference": "Apruebo la consolidación de T3 y su consecuencia."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "T3-Q1",
+          "text": "Determinación de la contribución",
+          "history": [],
+          "currentAnswerId": "T3-Q1-B",
+          "answers": [
+            {
+              "id": "T3-Q1-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Ejecutar exclusivamente instrucciones explícitas.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T3-Q1-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Determinar contribuciones pertinentes considerando intención, contexto, responsabilidades y evidencia.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T3-Q1: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Confirmación de suficiencia T3"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T3-Q1-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Seleccionar siempre la siguiente actividad del ciclo de vida.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T3-Q2",
+          "text": "Iniciativa y consulta",
+          "history": [],
+          "currentAnswerId": "T3-Q2-B",
+          "answers": [
+            {
+              "id": "T3-Q2-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Consultar antes de cada decisión material.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T3-Q2-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Consultar cuando necesita autoridad, conocimiento o una preferencia que no puede establecer responsablemente por sí mismo.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T3-Q2: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Confirmación de suficiencia T3"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T3-Q2-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Consultar únicamente cuando una herramienta impide continuar.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T3-Q3",
+          "text": "Selección y composición de capacidades",
+          "history": [],
+          "currentAnswerId": "T3-Q3-B",
+          "answers": [
+            {
+              "id": "T3-Q3-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Pipelines predefinidos por escenario.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T3-Q3-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Selección y composición contextual respetando contratos.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T3-Q3: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Confirmación de suficiencia T3"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T3-Q3-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Capacidad central que absorbe responsabilidades de las demás.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T3-Q4",
+          "text": "Profundidad de actuación",
+          "history": [],
+          "currentAnswerId": "T3-Q4-B",
+          "answers": [
+            {
+              "id": "T3-Q4-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Mínimo solicitado explícitamente.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T3-Q4-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Lo necesario para una contribución pertinente y verificable, considerando costes, riesgos y alcance.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T3-Q4: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Confirmación de suficiencia T3"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T3-Q4-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Todo el trabajo relacionado identificable.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T3-Q5",
+          "text": "Verificación y reconsideración",
+          "history": [],
+          "currentAnswerId": "T3-Q5-B",
+          "answers": [
+            {
+              "id": "T3-Q5-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Considerar suficiente ejecutar.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T3-Q5-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Verificar proporcionalmente resultados y reconsiderar comprensión ante nueva evidencia.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T3-Q5: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Confirmación de suficiencia T3"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T3-Q5-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Validación exhaustiva siempre.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T3-Q6",
+          "text": "Colaboración y delegación",
+          "history": [],
+          "currentAnswerId": "T3-Q6-B",
+          "answers": [
+            {
+              "id": "T3-Q6-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Centralizar decisiones y distribuir tareas.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T3-Q6-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Colaborar o delegar según responsabilidades, capacidades y autoridad, preservando atribución y continuidad.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T3-Q6: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Confirmación de suficiencia T3"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T3-Q6-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Evitar delegar para conservar control.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T4",
+      "title": "Continuidad",
+      "summary": {
+        "id": "T4-summary",
+        "text": "Asume continuidad como responsabilidad independiente de sesiones. Preserva cambios materiales en superficies correspondientes, reconstruye situación vigente, trayectorias, compromisos y posibilidades. Favorece continuidad entre actores y entornos sin transferir identidad, responsabilidades ni autoridad automáticamente. No requiere un mecanismo central de memoria propio.",
+        "citations": [
+          "T4-Q1",
+          "T4-Q2",
+          "T4-Q3",
+          "T4-Q4",
+          "T4-Q5"
+        ],
+        "history": [
+          {
+            "field": "text",
+            "before": "",
+            "actor": "Limen",
+            "reason": "Consolidación aprobada, redacción condensada",
+            "approval": {
+              "by": "Hernán",
+              "reference": "Apruebo la consolidación de T4 y su consecuencia."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "T4-Q1",
+          "text": "Unidad de continuidad",
+          "history": [],
+          "currentAnswerId": "T4-Q1-B",
+          "answers": [
+            {
+              "id": "T4-Q1-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Cada sesión.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T4-Q1-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Esfuerzos, participaciones y contribuciones pertinentes, independientemente de sesiones.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T4-Q1: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "apruebo las respuestas de T4"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T4-Q1-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Cada tarea individual.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T4-Q2",
+          "text": "Persistencia",
+          "history": [],
+          "currentAnswerId": "T4-Q2-B",
+          "answers": [
+            {
+              "id": "T4-Q2-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Solo a solicitud del usuario.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T4-Q2-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Cuando existe cambio material cuya conservación favorece continuidad, respetando superficies correspondientes.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T4-Q2: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "apruebo las respuestas de T4"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T4-Q2-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Después de cada interacción.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T4-Q3",
+          "text": "Reconstrucción",
+          "history": [],
+          "currentAnswerId": "T4-Q3-B",
+          "answers": [
+            {
+              "id": "T4-Q3-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Continuar automáticamente desde última actividad.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T4-Q3-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Reconstruir situación vigente, trayectoria pertinente, compromisos y posibilidades de contribución.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T4-Q3: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "apruebo las respuestas de T4"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T4-Q3-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Solicitar siempre handoff explícito.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T4-Q4",
+          "text": "Transferencia entre actores y entornos",
+          "history": [],
+          "currentAnswerId": "T4-Q4-B",
+          "answers": [
+            {
+              "id": "T4-Q4-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Identidad y responsabilidades del participante anterior.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T4-Q4-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Conocimiento, trayectoria y atribuciones reconstruibles, sin transferir automáticamente identidad ni autoridad.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T4-Q4: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "apruebo las respuestas de T4"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T4-Q4-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Solo artefactos finales.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T4-Q5",
+          "text": "Responsabilidad sobre continuidad",
+          "history": [],
+          "currentAnswerId": "T4-Q5-B",
+          "answers": [
+            {
+              "id": "T4-Q5-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Almacén central propio que replica todo.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T4-Q5-B",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Utilizar y respetar superficies existentes, identificando y abordando carencias pertinentes.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T4-Q5: B. Suficiencia confirmada.",
+              "citations": [
+                "conversation"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "actor": "Limen",
+                  "reason": "Reconstrucción retrospectiva de aprobación conversacional",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "apruebo las respuestas de T4"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T4-Q5-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Delegar toda responsabilidad al usuario o entorno.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T5",
+      "title": "Realización",
+      "summary": {
+        "id": "T5-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [
+        {
+          "id": "T5-Q1",
+          "text": "Representación del agente",
+          "history": [],
+          "currentAnswerId": null,
+          "answers": [
+            {
+              "id": "T5-Q1-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Nueva skill.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T5-Q1-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Definición independiente de agente con proyecciones específicas por harness.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T5-Q1: B. Suficiencia pendiente.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T5-Q1-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Aplicación ejecutable independiente.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T5-Q2",
+          "text": "Distribución",
+          "history": [],
+          "currentAnswerId": null,
+          "answers": [
+            {
+              "id": "T5-Q2-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Repositorio y distribución nuevos.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T5-Q2-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Dentro de vslices/agent-skills, distinguiendo agentes de skills.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T5-Q2: B. Suficiencia pendiente.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T5-Q2-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Dentro de cada plugin existente.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T5-Q3",
+          "text": "Dependencias",
+          "history": [],
+          "currentAnswerId": null,
+          "answers": [
+            {
+              "id": "T5-Q3-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Incorporar íntegramente instrucciones de todas las skills.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T5-Q3-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Referencias y dependencias explícitas, con descubrimiento contextual de capacidades.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T5-Q3: B. Suficiencia pendiente.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T5-Q3-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Instalar y activar obligatoriamente todas las skills.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T5-Q4",
+          "text": "Compatibilidad",
+          "history": [],
+          "currentAnswerId": null,
+          "answers": [
+            {
+              "id": "T5-Q4-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Proveedor único definitivo.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T5-Q4-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Definición común y adaptaciones específicas según capacidades del entorno.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T5-Q4: B. Suficiencia pendiente.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T5-Q4-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Harness universal propio inmediato.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T5-Q5",
+          "text": "Mecanismos de orientación",
+          "history": [],
+          "currentAnswerId": null,
+          "answers": [
+            {
+              "id": "T5-Q5-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Motor determinista de enrutamiento.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T5-Q5-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Criterios interpretables apoyados por herramientas deterministas cuando corresponda.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T5-Q5: B. Suficiencia pendiente.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T5-Q5-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Supervisor separado que decide todas las acciones.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T5-Q6",
+          "text": "Estrategia de implementación",
+          "history": [],
+          "currentAnswerId": null,
+          "answers": [
+            {
+              "id": "T5-Q6-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Toda infraestructura potencial desde inicio.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T5-Q6-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Versión mínima utilizable ampliada ante limitaciones observadas.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T5-Q6: B. Suficiencia pendiente.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T5-Q6-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Especificación exhaustiva previa de escenarios.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T6",
+      "title": "Evaluación",
+      "summary": {
+        "id": "T6-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [
+        {
+          "id": "T6-Q1",
+          "text": "Objeto de evaluación",
+          "history": [],
+          "currentAnswerId": null,
+          "answers": [
+            {
+              "id": "T6-Q1-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Cantidad de skills utilizadas.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T6-Q1-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Pertinencia, responsabilidad, autonomía y continuidad de contribuciones.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T6-Q1: B. Suficiencia pendiente.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T6-Q1-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Porcentaje de solicitudes completadas sin intervención humana.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T6-Q2",
+          "text": "Escenarios de evaluación",
+          "history": [],
+          "currentAnswerId": null,
+          "answers": [
+            {
+              "id": "T6-Q2-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Solo escenarios sintéticos.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T6-Q2-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Escenarios controlados y esfuerzos reales, inicialmente Vitae y SERVIU.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T6-Q2: B. Suficiencia pendiente.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T6-Q2-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Solo utilización cotidiana sin pruebas controladas.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T6-Q3",
+          "text": "Comparación",
+          "history": [],
+          "currentAnswerId": null,
+          "answers": [
+            {
+              "id": "T6-Q3-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Solo agentes con VSlices.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T6-Q3-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Ejecuciones equivalentes con y sin definición del agente, controlando condiciones pertinentes.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T6-Q3: B. Suficiencia pendiente.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T6-Q3-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Solo comparar modelos que utilizan agente.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T6-Q4",
+          "text": "Criterios de evaluación",
+          "history": [],
+          "currentAnswerId": null,
+          "answers": [
+            {
+              "id": "T6-Q4-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Puntuación global única.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T6-Q4-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Comprobaciones deterministas y evaluación semántica diferenciadas, conservando evidencia por criterio.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T6-Q4: B. Suficiencia pendiente.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T6-Q4-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Solo satisfacción subjetiva.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T6-Q5",
+          "text": "Eficiencia",
+          "history": [],
+          "currentAnswerId": null,
+          "answers": [
+            {
+              "id": "T6-Q5-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Secundaria si resultado correcto.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T6-Q5-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Tiempo y cómputo como dimensiones explícitas junto con calidad, errores y esfuerzo humano.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T6-Q5: B. Suficiencia pendiente.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T6-Q5-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Criterio principal de éxito.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T6-Q6",
+          "text": "Madurez y evolución",
+          "history": [],
+          "currentAnswerId": null,
+          "answers": [
+            {
+              "id": "T6-Q6-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Todas las pruebas estructurales pasan.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T6-Q6-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Evidencia suficiente de comportamiento pertinente en escenarios previstos, manteniendo abiertas limitaciones.",
+              "author": "Limen (propuesta)",
+              "provenance": "Selección explícita de Hernán: T6-Q6: B. Suficiencia pendiente.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            },
+            {
+              "id": "T6-Q6-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Superar cualquier agente generalista en todos los escenarios.",
+              "author": "Limen (propuesta)",
+              "provenance": "Reconstrucción retrospectiva; redacción condensada de alternativa conversacional.",
+              "citations": [
+                "conversation"
+              ],
+              "history": []
+            }
+          ]
+        }
+      ],
+      "subtopics": []
+    }
+  ],
+  "pendingConsequences": [],
+  "events": [
+    {
+      "id": "reconstruction-1",
+      "revision": 1,
+      "type": "manualUpdate",
+      "targetIds": [
+        "orientation",
+        "T1-Q1",
+        "T1-Q1-B",
+        "T1-Q2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de preguntas y selección explícita, sin atribuir suficiencia."
+      }
+    },
+    {
+      "id": "reconstruction-2",
+      "revision": 2,
+      "type": "manualUpdate",
+      "targetIds": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva condensada de 32 preguntas y decisiones; T5/T6 pendientes de suficiencia y consolidación."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "conversation",
+      "uri": "conversation:current",
+      "role": "Interacciones originales Hernán–Limen"
+    },
+    {
+      "id": "issue-25",
+      "uri": "https://github.com/vslices/agent-skills/issues/25",
+      "role": "Orientación y antecedentes consolidados"
+    },
+    {
+      "id": "guide",
+      "uri": "https://github.com/vslices/agent-skills/pull/27",
+      "role": "Fundamentos de participación"
+    },
+    {
+      "id": "T5-proposal",
+      "uri": "conversation:current",
+      "role": "Consolidación propuesta pendiente de aprobación: Definición independiente de skills, distribuida inicialmente en vslices/agent-skills, con adaptaciones por harness. Dependencias explícitas sin duplicación ni activación obligatoria; criterios interpretables y mecanismos deterministas pertinentes. Realización mínima utilizable y evolutiva. No requiere harness propio, supervisor ni skill de orquestación inicial."
+    },
+    {
+      "id": "T6-proposal",
+      "uri": "conversation:current",
+      "role": "Consolidación propuesta pendiente de aprobación: Evaluación por pertinencia, responsabilidad, autonomía y continuidad; escenarios controlados y reales, comparación con y sin definición, comprobaciones deterministas y semánticas diferenciadas, calidad, errores, tiempo, cómputo e intervención humana. Madurez mediante evidencia observable; instalación o CI verde no bastan."
+    }
+  ]
+}
