@@ -1,0 +1,3340 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "participacion-vslices",
+  "contextId": "participacion-vslices",
+  "revision": 2,
+  "previousRevision": 1,
+  "activity": {
+    "id": "activity",
+    "phase": "exploring"
+  },
+  "orientation": {
+    "id": "orientation",
+    "text": "Participacion de agentes de IA como actores dentro de VSlices\nDescubrir conocimientos, criterios, responsabilidades y mecanismos para contribuir de manera autonoma y responsable.\nDesde capacidades especializadas hacia un modelo de participacion y composicion pertinente en trabajo real.\nSin presuponer skill de orquestacion\nSin pipeline obligatorio\nCapacidades internas y externas\nDistinguir capacidad, responsabilidad, autoridad y autonomia\nSin compromiso tecnico prematuro\nVitae y SERVIU como casos de contraste",
+    "confirmed": true,
+    "history": [
+      {
+        "field": "confirmed",
+        "before": false,
+        "reason": "Reconstrucción retrospectiva de decisión conversacional",
+        "actor": "Limen",
+        "approval": {
+          "by": "Hernán",
+          "reference": "apruebo B)"
+        }
+      }
+    ],
+    "provenance": "Reconstrucción de orientación aprobada en conversación; fuente checkpoint y transcripción."
+  },
+  "topics": [
+    {
+      "id": "T1",
+      "title": "Naturaleza de la participación",
+      "summary": {
+        "id": "T1-summary",
+        "text": "La participación en VSlices constituye una relación situada entre un actor y un contexto de trabajo, no una propiedad intrínseca del actor ni una adhesión metodológica exclusiva. [T1-Q1, T1-Q3]\n\nUn actor puede utilizar capacidades de VSlices sin participar en sus contextos de trabajo, así como participar en ellos utilizando capacidades externas. [T1-Q2]\n\nLa participación admite un fundamento conceptual común para diferentes tipos de actores, sin desconocer sus diferencias materiales, capacidades, condiciones y responsabilidades. [T1-Q4]\n\nLa participación efectiva no requiere necesariamente reconocimiento consciente o intencional. Sin embargo, contribuir a un contexto no implica haber aceptado sus compromisos metodológicos. [T1-Q5]\n\nParticipar tampoco exige conformidad intelectual: los actores pueden disentir, proponer alternativas y contribuir a la evolución de VSlices, respetando las responsabilidades, autoridades y compromisos legítimos del contexto. [T1-Q6]",
+        "citations": [
+          "T1-Q1",
+          "T1-Q2",
+          "T1-Q3",
+          "T1-Q4",
+          "T1-Q5",
+          "T1-Q6"
+        ],
+        "history": [
+          {
+            "field": "text",
+            "before": "",
+            "reason": "Reconstrucción retrospectiva de decisión conversacional",
+            "actor": "Limen",
+            "approval": {
+              "by": "Hernán",
+              "reference": "Apruebo la consolidación de T1."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "T1-Q1",
+          "text": "¿Qué relación debería existir entre un actor y VSlices?",
+          "history": [],
+          "currentAnswerId": "T1-Q1-D",
+          "answers": [
+            {
+              "id": "T1-Q1-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Participación metodológica. VSlices proporciona una metodología que el actor aplica durante su trabajo.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q1-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Participación contextual. VSlices proporciona un entorno conceptual y operacional dentro del cual el actor desarrolla sus responsabilidades.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q1-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Participación compositiva. VSlices proporciona conocimiento, criterios y capacidades que el actor puede incorporar a su actuación, sin que su participación deba quedar completamente contenida dentro de VSlices.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q1-D",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Participación contextual y compositiva. El actor puede participar dentro del entorno de VSlices, pero también incorporar sus conceptos y capacidades en otros entornos, sin que VSlices determine exhaustivamente su actuación.",
+              "author": "Limen (propuesta)",
+              "provenance": "Seleccionada por Hernán; suficiencia confirmada.",
+              "citations": [
+                "transcripcion",
+                "checkpoint"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Reconstrucción retrospectiva de decisión conversacional",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "T1-Q1: D; suficiencia confirmada"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "T1-Q2",
+          "text": "¿Qué determina que un actor esté participando en VSlices?",
+          "history": [],
+          "currentAnswerId": "T1-Q2-D",
+          "answers": [
+            {
+              "id": "T1-Q2-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Declaración explícita. Participa cuando se establece expresamente que su trabajo se desarrollará bajo VSlices.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q2-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Utilización de capacidades. Participa cuando utiliza conceptos, criterios o capacidades de VSlices.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q2-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Pertenencia contextual. Participa cuando contribuye a un entorno de trabajo que utiliza VSlices, independientemente de las capacidades que emplee.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q2-D",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Distinción entre utilización y participación. Utilizar capacidades de VSlices y participar en un entorno de VSlices son relaciones diferentes. Pueden coexistir, pero ninguna implica necesariamente la otra.",
+              "author": "Limen (propuesta)",
+              "provenance": "Seleccionada por Hernán; suficiencia confirmada.",
+              "citations": [
+                "transcripcion",
+                "checkpoint"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Reconstrucción retrospectiva de decisión conversacional",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "T1-Q2: D; suficiencia confirmada"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "T1-Q3",
+          "text": "¿La participación en VSlices debería entenderse como una característica del actor o como una relación con un contexto de trabajo?",
+          "history": [],
+          "currentAnswerId": "T1-Q3-C",
+          "answers": [
+            {
+              "id": "T1-Q3-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Actor. Es una característica relativamente estable del actor.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q3-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Contexto. Depende exclusivamente del entorno de trabajo.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q3-C",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Relación situada. Surge de la relación entre un actor y un contexto particular, pudiendo variar entre contextos y momentos.",
+              "author": "Limen (propuesta)",
+              "provenance": "Seleccionada por Hernán; suficiencia confirmada.",
+              "citations": [
+                "transcripcion",
+                "checkpoint"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Reconstrucción retrospectiva de decisión conversacional",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "T1-Q3: C; suficiencia confirmada"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T1-Q3-D",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Otra interpretación.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T1-Q4",
+          "text": "¿Debería el modelo de participación distinguir inicialmente entre actores humanos y agentes de IA?",
+          "history": [],
+          "currentAnswerId": "T1-Q4-C",
+          "answers": [
+            {
+              "id": "T1-Q4-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Modelo exclusivo para IA. Diseñado específicamente para agentes artificiales.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q4-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Modelo indiferenciado. Humanos y agentes participan bajo exactamente los mismos conceptos y condiciones.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q4-C",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Fundamento común. Comparten conceptos generales de participación, reconociendo diferencias en capacidades, condiciones y responsabilidades.",
+              "author": "Limen (propuesta)",
+              "provenance": "Seleccionada por Hernán; suficiencia confirmada.",
+              "citations": [
+                "transcripcion",
+                "checkpoint"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Reconstrucción retrospectiva de decisión conversacional",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "T1-Q4: C; suficiencia confirmada"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T1-Q4-D",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Otra interpretación.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T1-Q5",
+          "text": "¿Es necesario que un actor reconozca explícitamente que participa en VSlices para considerar que está participando?",
+          "history": [],
+          "currentAnswerId": "T1-Q5-C",
+          "answers": [
+            {
+              "id": "T1-Q5-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Sí. La participación requiere reconocimiento explícito del actor.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q5-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "No. Basta con contribuir al contexto de trabajo.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q5-C",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Distinguir participación efectiva de participación consciente e intencional. Un actor puede contribuir sin conocer VSlices, pero esto no implica que haya aceptado sus compromisos metodológicos.",
+              "author": "Limen (propuesta)",
+              "provenance": "Seleccionada por Hernán; suficiencia confirmada.",
+              "citations": [
+                "transcripcion",
+                "checkpoint"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Reconstrucción retrospectiva de decisión conversacional",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "T1-Q5: C; suficiencia confirmada"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T1-Q5-D",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Otra interpretación.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "T1-Q6",
+          "text": "¿Qué ocurre cuando un actor participa en VSlices, pero discrepa de alguno de sus criterios metodológicos?",
+          "history": [],
+          "currentAnswerId": "T1-Q6-C",
+          "answers": [
+            {
+              "id": "T1-Q6-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Deja de participar mientras mantenga esa discrepancia.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q6-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Puede participar, pero debe actuar conforme a los criterios de VSlices.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T1-Q6-C",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Puede participar, disentir y proponer alternativas, respetando los compromisos y autoridades legítimas del contexto particular.",
+              "author": "Limen (propuesta)",
+              "provenance": "Seleccionada por Hernán; suficiencia confirmada.",
+              "citations": [
+                "transcripcion",
+                "checkpoint"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Reconstrucción retrospectiva de decisión conversacional",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "T1-Q6: C; suficiencia confirmada"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T1-Q6-D",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Otra interpretación.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            }
+          ]
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T2",
+      "title": "Roles y responsabilidades",
+      "summary": {
+        "id": "T2-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [
+        {
+          "id": "T2-Q1",
+          "text": "¿Qué representa un rol dentro de VSlices?",
+          "history": [],
+          "currentAnswerId": "T2-Q1-C",
+          "answers": [
+            {
+              "id": "T2-Q1-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Una categoría predefinida de actor.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T2-Q1-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Una agrupación de capacidades disponibles.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T2-Q1-C",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Una posición funcional dentro de un contexto de participación, que permite establecer expectativas y responsabilidades.",
+              "author": "Limen (propuesta)",
+              "provenance": "Confirmo la suficiencia de T2-Q1. Suficiencia confirmada.",
+              "citations": [
+                "transcripcion",
+                "checkpoint"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Reconstrucción retrospectiva de decisión conversacional",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "T2-Q1: C; selección explícita, sin suficiencia"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Decision explicita del usuario",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Confirmo la suficiencia de T2-Q1."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T2-Q1-D",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Otra interpretación.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T2-Q2",
+          "text": "¿Es necesario desempeñar un rol para asumir una responsabilidad?",
+          "history": [],
+          "currentAnswerId": "T2-Q2-C",
+          "answers": [
+            {
+              "id": "T2-Q2-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Sí. Toda responsabilidad debe pertenecer a un rol explícito.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T2-Q2-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "No. Las responsabilidades son completamente independientes de los roles.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T2-Q2-C",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "No necesariamente. Un rol puede agrupar responsabilidades recurrentes, pero un actor también puede asumir responsabilidades particulares sin adquirir un nuevo rol.",
+              "author": "Limen (propuesta)",
+              "provenance": "Confirmo la suficiencia de T2-Q2. Suficiencia confirmada.",
+              "citations": [
+                "transcripcion",
+                "checkpoint"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Reconstrucción retrospectiva de decisión conversacional",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "T2-Q2: C; selección explícita, sin suficiencia"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Decision explicita del usuario",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Confirmo la suficiencia de T2-Q2."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T2-Q2-D",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Otra interpretación.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T2-Q3",
+          "text": "¿Puede un actor desempeñar varios roles dentro de un mismo contexto?",
+          "history": [],
+          "currentAnswerId": "T2-Q3-C",
+          "answers": [
+            {
+              "id": "T2-Q3-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "No. Cada actor debe tener un único rol por contexto.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T2-Q3-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Sí, pero solo uno puede estar activo en un momento determinado.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T2-Q3-C",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Sí. Puede desempeñar varios roles, incluso simultáneamente, siempre que se reconozcan sus responsabilidades y posibles incompatibilidades.",
+              "author": "Limen (propuesta)",
+              "provenance": "Confirmo la suficiencia de T2-Q3. Suficiencia confirmada.",
+              "citations": [
+                "transcripcion",
+                "checkpoint"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Reconstrucción retrospectiva de decisión conversacional",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "T2-Q3: C; selección explícita, sin suficiencia"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Decision explicita del usuario",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Confirmo la suficiencia de T2-Q3."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T2-Q3-D",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Otra interpretación.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T2-Q4",
+          "text": "¿Cómo llega un actor a desempeñar un rol?",
+          "history": [],
+          "currentAnswerId": "T2-Q4-D",
+          "answers": [
+            {
+              "id": "T2-Q4-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Mediante asignación explícita por otro actor autorizado.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T2-Q4-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Mediante iniciativa propia, según sus capacidades e intereses.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T2-Q4-C",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Por su comportamiento y contribuciones observables.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T2-Q4-D",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Mediante cualquiera de estos mecanismos, distinguiendo el rol asignado, asumido y observado, sin equiparar sus consecuencias ni autoridad.",
+              "author": "Limen (propuesta)",
+              "provenance": "T2-Q4: D Suficiencia pendiente.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Decision explicita del usuario",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "T2-Q4: D"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T2 — Roles y responsabilidades"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T2-Q4-E",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Otra interpretación.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T2-Q5",
+          "text": "¿Qué significa que un actor tenga una responsabilidad?",
+          "history": [],
+          "currentAnswerId": "T2-Q5-C",
+          "answers": [
+            {
+              "id": "T2-Q5-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Que debe ejecutar determinadas actividades.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T2-Q5-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Que debe producir determinados resultados.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T2-Q5-C",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Que debe hacerse cargo de un aspecto del trabajo, pudiendo requerir actividades, resultados, decisiones o seguimiento según el contexto.",
+              "author": "Limen (propuesta)",
+              "provenance": "T2-Q5: C Suficiencia pendiente.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Decision explicita del usuario",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "T2-Q5: C"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T2 — Roles y responsabilidades"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T2-Q5-D",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Otra interpretación.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T2-Q6",
+          "text": "¿Pueden varios actores compartir una misma responsabilidad?",
+          "history": [],
+          "currentAnswerId": "T2-Q6-C",
+          "answers": [
+            {
+              "id": "T2-Q6-A",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "No. Cada responsabilidad debe tener un único actor responsable.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T2-Q6-B",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Sí, sin necesidad de distinguir sus contribuciones individuales.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            },
+            {
+              "id": "T2-Q6-C",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Sí, siempre que puedan distinguirse sus compromisos, contribuciones y mecanismos de coordinación cuando resulte necesario.",
+              "author": "Limen (propuesta)",
+              "provenance": "T2-Q6: C Suficiencia pendiente.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Decision explicita del usuario",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "T2-Q6: C"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T2 — Roles y responsabilidades"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "T2-Q6-D",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "text": "Otra interpretación.",
+              "author": "Limen (propuesta)",
+              "provenance": "Alternativa original; no seleccionada ni rechazada.",
+              "citations": [
+                "transcripcion"
+              ],
+              "history": []
+            }
+          ],
+          "state": "Answered"
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T3",
+      "title": "Autoridad y autonomia",
+      "summary": {
+        "id": "T3-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [
+        {
+          "id": "T3-Q1",
+          "text": "¿Qué criterio adoptar respecto de autoridad?",
+          "history": [],
+          "currentAnswerId": "T3-Q1-P",
+          "answers": [
+            {
+              "id": "T3-Q1-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Autoridad: participar, desempeñar un rol o poseer una capacidad no confiere automáticamente autoridad; establecerla mediante fuentes legítimas del contexto.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T3 — Autoridad y autonomia"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T3-Q2",
+          "text": "¿Qué criterio adoptar respecto de autonomía?",
+          "history": [],
+          "currentAnswerId": "T3-Q2-P",
+          "answers": [
+            {
+              "id": "T3-Q2-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Autonomía: determinar cómo contribuir, decidir y actuar dentro del ámbito autorizado sin aprobación de cada paso.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T3 — Autoridad y autonomia"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T3-Q3",
+          "text": "¿Qué criterio adoptar respecto de autorización?",
+          "history": [],
+          "currentAnswerId": "T3-Q3-P",
+          "answers": [
+            {
+              "id": "T3-Q3-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Autorización: distinguir autoridad para decidir, autorización para actuar y permisos técnicos.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T3 — Autoridad y autonomia"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T3-Q4",
+          "text": "¿Qué criterio adoptar respecto de límites?",
+          "history": [],
+          "currentAnswerId": "T3-Q4-P",
+          "answers": [
+            {
+              "id": "T3-Q4-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Límites: investigar, proponer y solicitar intervención cuando se exceda la autoridad.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T3 — Autoridad y autonomia"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T3-Q5",
+          "text": "¿Qué criterio adoptar respecto de incertidumbre?",
+          "history": [],
+          "currentAnswerId": "T3-Q5-P",
+          "answers": [
+            {
+              "id": "T3-Q5-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Incertidumbre: desconocer un límite no confiere autoridad; resolver proporcionalmente a las consecuencias.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T3 — Autoridad y autonomia"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T3-Q6",
+          "text": "¿Qué criterio adoptar respecto de delegación?",
+          "history": [],
+          "currentAnswerId": "T3-Q6-P",
+          "answers": [
+            {
+              "id": "T3-Q6-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Delegación: alcance reconocible, sin transferencia necesaria de toda responsabilidad.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T3 — Autoridad y autonomia"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T4",
+      "title": "Orientacion y recuperacion de contexto",
+      "summary": {
+        "id": "T4-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [
+        {
+          "id": "T4-Q1",
+          "text": "¿Qué criterio adoptar respecto de orientación situada?",
+          "history": [],
+          "currentAnswerId": "T4-Q1-P",
+          "answers": [
+            {
+              "id": "T4-Q1-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Orientación situada: comprensión suficiente del contexto, no exhaustiva.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T4 — Orientacion y recuperacion de contexto"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T4-Q2",
+          "text": "¿Qué criterio adoptar respecto de recuperación?",
+          "history": [],
+          "currentAnswerId": "T4-Q2-P",
+          "answers": [
+            {
+              "id": "T4-Q2-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Recuperación: aprovechar conocimiento existente antes de repetir trabajo.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T4 — Orientacion y recuperacion de contexto"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T4-Q3",
+          "text": "¿Qué criterio adoptar respecto de suficiencia?",
+          "history": [],
+          "currentAnswerId": "T4-Q3-P",
+          "answers": [
+            {
+              "id": "T4-Q3-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Suficiencia: profundidad según próxima decisión responsable y consecuencias.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T4 — Orientacion y recuperacion de contexto"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T4-Q4",
+          "text": "¿Qué criterio adoptar respecto de estado epistemológico?",
+          "history": [],
+          "currentAnswerId": "T4-Q4-P",
+          "answers": [
+            {
+              "id": "T4-Q4-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Estado epistemológico: distinguir conocimiento, interpretación, decisiones, propuestas e incertidumbre.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T4 — Orientacion y recuperacion de contexto"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T4-Q5",
+          "text": "¿Qué criterio adoptar respecto de orientación continua?",
+          "history": [],
+          "currentAnswerId": "T4-Q5-P",
+          "answers": [
+            {
+              "id": "T4-Q5-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Orientación continua: reconsiderar comprensión sin reiniciar necesariamente.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T4 — Orientacion y recuperacion de contexto"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T4-Q6",
+          "text": "¿Qué criterio adoptar respecto de instrumentos?",
+          "history": [],
+          "currentAnswerId": "T4-Q6-P",
+          "answers": [
+            {
+              "id": "T4-Q6-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Instrumentos: Lifecycle Navigator, Modality Navigator y Knowledge Reader sin secuencia obligatoria.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T4 — Orientacion y recuperacion de contexto"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T5",
+      "title": "Descubrimiento y composicion de capacidades",
+      "summary": {
+        "id": "T5-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [
+        {
+          "id": "T5-Q1",
+          "text": "¿Qué criterio adoptar respecto de pertinencia?",
+          "history": [],
+          "currentAnswerId": "T5-Q1-P",
+          "answers": [
+            {
+              "id": "T5-Q1-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Pertinencia: seleccionar capacidades según necesidades del trabajo.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T5 — Descubrimiento y composicion de capacidades"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T5-Q2",
+          "text": "¿Qué criterio adoptar respecto de procedencia?",
+          "history": [],
+          "currentAnswerId": "T5-Q2-P",
+          "answers": [
+            {
+              "id": "T5-Q2-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Procedencia: admitir capacidades VSlices, externas y propias del actor.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T5 — Descubrimiento y composicion de capacidades"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T5-Q3",
+          "text": "¿Qué criterio adoptar respecto de descubrimiento?",
+          "history": [],
+          "currentAnswerId": "T5-Q3-P",
+          "answers": [
+            {
+              "id": "T5-Q3-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Descubrimiento: conocer capacidades disponibles, responsabilidades, condiciones y límites.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T5 — Descubrimiento y composicion de capacidades"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T5-Q4",
+          "text": "¿Qué criterio adoptar respecto de composición?",
+          "history": [],
+          "currentAnswerId": "T5-Q4-P",
+          "answers": [
+            {
+              "id": "T5-Q4-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Composición: contribuciones complementarias y contratos compatibles.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T5 — Descubrimiento y composicion de capacidades"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T5-Q5",
+          "text": "¿Qué criterio adoptar respecto de sustitución?",
+          "history": [],
+          "currentAnswerId": "T5-Q5-P",
+          "answers": [
+            {
+              "id": "T5-Q5-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Sustitución: satisfacer suficientemente la necesidad respetando compromisos.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T5 — Descubrimiento y composicion de capacidades"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T5-Q6",
+          "text": "¿Qué criterio adoptar respecto de ausencia?",
+          "history": [],
+          "currentAnswerId": "T5-Q6-P",
+          "answers": [
+            {
+              "id": "T5-Q6-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Ausencia: buscar alternativas, contribuir parcialmente o proponer desarrollo.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T5 — Descubrimiento y composicion de capacidades"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T5-Q7",
+          "text": "¿Qué criterio adoptar respecto de economía de inferencia?",
+          "history": [],
+          "currentAnswerId": "T5-Q7-P",
+          "answers": [
+            {
+              "id": "T5-Q7-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Economía de inferencia: delegar operaciones deterministas a mecanismos verificables cuando sea pertinente.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T5 — Descubrimiento y composicion de capacidades"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T6",
+      "title": "Decision y actuacion",
+      "summary": {
+        "id": "T6-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [
+        {
+          "id": "T6-Q1",
+          "text": "¿Qué criterio adoptar respecto de iniciativa?",
+          "history": [],
+          "currentAnswerId": "T6-Q1-P",
+          "answers": [
+            {
+              "id": "T6-Q1-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Iniciativa: identificar y realizar contribuciones pertinentes dentro de responsabilidad.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T6 — Decision y actuacion"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T6-Q2",
+          "text": "¿Qué criterio adoptar respecto de decisión?",
+          "history": [],
+          "currentAnswerId": "T6-Q2-P",
+          "answers": [
+            {
+              "id": "T6-Q2-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Decisión: comparar, seleccionar y justificar proporcionalmente.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T6 — Decision y actuacion"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T6-Q3",
+          "text": "¿Qué criterio adoptar respecto de actuación?",
+          "history": [],
+          "currentAnswerId": "T6-Q3-P",
+          "answers": [
+            {
+              "id": "T6-Q3-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Actuación: distinguir intención, decisión, intento, ejecución y resultado observado.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T6 — Decision y actuacion"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T6-Q4",
+          "text": "¿Qué criterio adoptar respecto de incertidumbre?",
+          "history": [],
+          "currentAnswerId": "T6-Q4-P",
+          "answers": [
+            {
+              "id": "T6-Q4-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Incertidumbre: experimentos acotados, seguros y autorizados.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T6 — Decision y actuacion"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T6-Q5",
+          "text": "¿Qué criterio adoptar respecto de revisión?",
+          "history": [],
+          "currentAnswerId": "T6-Q5-P",
+          "answers": [
+            {
+              "id": "T6-Q5-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Revisión: contrastar resultados y expectativas, revisar decisiones.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T6 — Decision y actuacion"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T6-Q6",
+          "text": "¿Qué criterio adoptar respecto de bloqueos?",
+          "history": [],
+          "currentAnswerId": "T6-Q6-P",
+          "answers": [
+            {
+              "id": "T6-Q6-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Bloqueos: distinguir comprobados de supuestos y explorar alternativas razonables.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T6 — Decision y actuacion"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T6-Q7",
+          "text": "¿Qué criterio adoptar respecto de orientación metodológica?",
+          "history": [],
+          "currentAnswerId": "T6-Q7-P",
+          "answers": [
+            {
+              "id": "T6-Q7-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Orientación metodológica: lifecycle y modalidades informan sin determinar mecánicamente.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T6 — Decision y actuacion"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T7",
+      "title": "Colaboracion entre actores",
+      "summary": {
+        "id": "T7-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [
+        {
+          "id": "T7-Q1",
+          "text": "¿Qué criterio adoptar respecto de diferenciación?",
+          "history": [],
+          "currentAnswerId": "T7-Q1-P",
+          "answers": [
+            {
+              "id": "T7-Q1-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Diferenciación: colaborar sin compartir identidad, rol, capacidades ni autoridad.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T7 — Colaboracion entre actores"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T7-Q2",
+          "text": "¿Qué criterio adoptar respecto de coordinación?",
+          "history": [],
+          "currentAnswerId": "T7-Q2-P",
+          "answers": [
+            {
+              "id": "T7-Q2-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Coordinación: acuerdos proporcionales a dependencias reales.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T7 — Colaboracion entre actores"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T7-Q3",
+          "text": "¿Qué criterio adoptar respecto de delegación?",
+          "history": [],
+          "currentAnswerId": "T7-Q3-P",
+          "answers": [
+            {
+              "id": "T7-Q3-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Delegación: propósito, alcance, restricciones, resultados y autoridad sin prescripción innecesaria.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T7 — Colaboracion entre actores"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T7-Q4",
+          "text": "¿Qué criterio adoptar respecto de integración?",
+          "history": [],
+          "currentAnswerId": "T7-Q4-P",
+          "answers": [
+            {
+              "id": "T7-Q4-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Integración: evaluar contribuciones recibidas antes de incorporar.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T7 — Colaboracion entre actores"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T7-Q5",
+          "text": "¿Qué criterio adoptar respecto de desacuerdo?",
+          "history": [],
+          "currentAnswerId": "T7-Q5-P",
+          "answers": [
+            {
+              "id": "T7-Q5-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Desacuerdo: admitir divergencias sin fabricar consenso.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T7 — Colaboracion entre actores"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T7-Q6",
+          "text": "¿Qué criterio adoptar respecto de atribución?",
+          "history": [],
+          "currentAnswerId": "T7-Q6-P",
+          "answers": [
+            {
+              "id": "T7-Q6-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Atribución: preservar procedencia intelectual y material.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T7 — Colaboracion entre actores"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T7-Q7",
+          "text": "¿Qué criterio adoptar respecto de participación múltiple?",
+          "history": [],
+          "currentAnswerId": "T7-Q7-P",
+          "answers": [
+            {
+              "id": "T7-Q7-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Participación múltiple: sin jerarquía permanente ni orquestador obligatorio.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T7 — Colaboracion entre actores"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T7-Q8",
+          "text": "¿Cómo diferenciar materialmente los roles de actores humanos e inferenciales sin establecer una jerarquía intrínseca?",
+          "history": [],
+          "currentAnswerId": "T7-Q8-P",
+          "state": "Answered",
+          "answers": [
+            {
+              "id": "T7-Q8-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "La distribución de roles y responsabilidades entre actores humanos e inferenciales debe reconocer sus diferencias materiales de capacidades, condiciones y relación con las consecuencias del trabajo. Habitualmente, la participación humana permite incorporar dimensiones del impacto vivido, social y organizacional que un agente inferencial puede no comprender suficientemente. Esta diferenciación justifica una distribución contextual de responsabilidades, pero no establece una jerarquía intrínseca basada en la naturaleza del actor. La autoridad debe fundamentarse en las responsabilidades, capacidades pertinentes y compromisos legítimos del contexto, no exclusivamente en el tipo de actor.",
+              "author": "Limen (formulación a partir de observación de Hernán)",
+              "provenance": "Apruebo: T7-Q8",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación explícita",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T7-Q8"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T8",
+      "title": "Continuidad de la participacion",
+      "summary": {
+        "id": "T8-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [
+        {
+          "id": "T8-Q1",
+          "text": "¿Qué criterio adoptar respecto de persistencia?",
+          "history": [],
+          "currentAnswerId": "T8-Q1-P",
+          "answers": [
+            {
+              "id": "T8-Q1-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Persistencia: conservar conocimiento, decisiones, compromisos y estado relevantes.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T8 — Continuidad de la participacion"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T8-Q2",
+          "text": "¿Qué criterio adoptar respecto de reconstrucción?",
+          "history": [],
+          "currentAnswerId": "T8-Q2-P",
+          "answers": [
+            {
+              "id": "T8-Q2-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Reconstrucción: permitir reconstruir suficientemente contexto.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T8 — Continuidad de la participacion"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T8-Q3",
+          "text": "¿Qué criterio adoptar respecto de transferencia?",
+          "history": [],
+          "currentAnswerId": "T8-Q3-P",
+          "answers": [
+            {
+              "id": "T8-Q3-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Transferencia: responsabilidades y conocimiento sin presuponer identidad o autoridad.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T8 — Continuidad de la participacion"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T8-Q4",
+          "text": "¿Qué criterio adoptar respecto de evolución?",
+          "history": [],
+          "currentAnswerId": "T8-Q4-P",
+          "answers": [
+            {
+              "id": "T8-Q4-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Evolución: preservar cambios materiales, motivos y procedencia.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T8 — Continuidad de la participacion"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T8-Q5",
+          "text": "¿Qué criterio adoptar respecto de distribución?",
+          "history": [],
+          "currentAnswerId": "T8-Q5-P",
+          "answers": [
+            {
+              "id": "T8-Q5-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Distribución: múltiples artefactos y sistemas sin estado global obligatorio.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T8 — Continuidad de la participacion"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T8-Q6",
+          "text": "¿Qué criterio adoptar respecto de proporcionalidad?",
+          "history": [],
+          "currentAnswerId": "T8-Q6-P",
+          "answers": [
+            {
+              "id": "T8-Q6-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Proporcionalidad: conservar aquello cuya pérdida perjudique continuidad.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T8 — Continuidad de la participacion"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T8-Q7",
+          "text": "¿Qué criterio adoptar respecto de integridad?",
+          "history": [],
+          "currentAnswerId": "T8-Q7-P",
+          "answers": [
+            {
+              "id": "T8-Q7-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Integridad: distinguir persistencia verificable de contexto conversacional.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T8 — Continuidad de la participacion"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T9",
+      "title": "Relacion con modelo de inferencia y harness",
+      "summary": {
+        "id": "T9-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [
+        {
+          "id": "T9-Q1",
+          "text": "¿Qué criterio adoptar respecto de modelo?",
+          "history": [],
+          "currentAnswerId": "T9-Q1-P",
+          "answers": [
+            {
+              "id": "T9-Q1-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Modelo: capacidades de procesamiento sin definir totalidad del actor.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T9 — Relacion con modelo de inferencia y harness"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T9-Q2",
+          "text": "¿Qué criterio adoptar respecto de harness?",
+          "history": [],
+          "currentAnswerId": "T9-Q2-P",
+          "answers": [
+            {
+              "id": "T9-Q2-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Harness: condiciones operativas, interacción, herramientas, persistencia y restricciones.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T9 — Relacion con modelo de inferencia y harness"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T9-Q3",
+          "text": "¿Qué criterio adoptar respecto de skills?",
+          "history": [],
+          "currentAnswerId": "T9-Q3-P",
+          "answers": [
+            {
+              "id": "T9-Q3-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Skills: conocimiento y capacidades reutilizables sin ser necesariamente actores.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T9 — Relacion con modelo de inferencia y harness"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T9-Q4",
+          "text": "¿Qué criterio adoptar respecto de independencia conceptual?",
+          "history": [],
+          "currentAnswerId": "T9-Q4-P",
+          "answers": [
+            {
+              "id": "T9-Q4-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Independencia conceptual: sin dependencia de proveedor, modelo o harness particular.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T9 — Relacion con modelo de inferencia y harness"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T9-Q5",
+          "text": "¿Qué criterio adoptar respecto de adaptación?",
+          "history": [],
+          "currentAnswerId": "T9-Q5-P",
+          "answers": [
+            {
+              "id": "T9-Q5-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Adaptación: reconocer capacidades y restricciones efectivas.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T9 — Relacion con modelo de inferencia y harness"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T9-Q6",
+          "text": "¿Qué criterio adoptar respecto de composición de agentes?",
+          "history": [],
+          "currentAnswerId": "T9-Q6-P",
+          "answers": [
+            {
+              "id": "T9-Q6-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Composición de agentes: cuando distribución de responsabilidades o capacidades lo justifique.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T9 — Relacion con modelo de inferencia y harness"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T9-Q7",
+          "text": "¿Qué criterio adoptar respecto de continuidad e identidad?",
+          "history": [],
+          "currentAnswerId": "T9-Q7-P",
+          "answers": [
+            {
+              "id": "T9-Q7-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Continuidad e identidad: cambio de modelo o harness no demuestra continuidad ni discontinuidad.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T9 — Relacion con modelo de inferencia y harness"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T10",
+      "title": "Realizacion y evaluacion experimental",
+      "summary": {
+        "id": "T10-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [
+        {
+          "id": "T10-Q1",
+          "text": "¿Qué criterio adoptar respecto de realización?",
+          "history": [],
+          "currentAnswerId": "T10-Q1-P",
+          "answers": [
+            {
+              "id": "T10-Q1-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Realización: sin presuponer skill única, agente central o pipeline.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T10 — Realizacion y evaluacion experimental"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T10-Q2",
+          "text": "¿Qué criterio adoptar respecto de experimentación?",
+          "history": [],
+          "currentAnswerId": "T10-Q2-P",
+          "answers": [
+            {
+              "id": "T10-Q2-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Experimentación: situaciones reales para descubrir necesidades y límites.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T10 — Realizacion y evaluacion experimental"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T10-Q3",
+          "text": "¿Qué criterio adoptar respecto de vitae?",
+          "history": [],
+          "currentAnswerId": "T10-Q3-P",
+          "answers": [
+            {
+              "id": "T10-Q3-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Vitae: transición de producto definido a primera realización.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T10 — Realizacion y evaluacion experimental"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T10-Q4",
+          "text": "¿Qué criterio adoptar respecto de serviu?",
+          "history": [],
+          "currentAnswerId": "T10-Q4-P",
+          "answers": [
+            {
+              "id": "T10-Q4-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "SERVIU: trabajo existente con restricciones y compromisos previos.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T10 — Realizacion y evaluacion experimental"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T10-Q5",
+          "text": "¿Qué criterio adoptar respecto de evaluación?",
+          "history": [],
+          "currentAnswerId": "T10-Q5-P",
+          "answers": [
+            {
+              "id": "T10-Q5-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Evaluación: pertinencia, autonomía, autoridad, calidad, continuidad, colaboración y recursos.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T10 — Realizacion y evaluacion experimental"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T10-Q6",
+          "text": "¿Qué criterio adoptar respecto de comparación?",
+          "history": [],
+          "currentAnswerId": "T10-Q6-P",
+          "answers": [
+            {
+              "id": "T10-Q6-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Comparación: con y sin mecanismos, sin atribución causal automática.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T10 — Realizacion y evaluacion experimental"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        },
+        {
+          "id": "T10-Q7",
+          "text": "¿Qué criterio adoptar respecto de evolución?",
+          "history": [],
+          "currentAnswerId": "T10-Q7-P",
+          "answers": [
+            {
+              "id": "T10-Q7-P",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "text": "Evolución: mecanismos ante presión observable y revisión mediante evidencia.",
+              "author": "Limen (propuesta)",
+              "provenance": "Propuesta integral pendiente de aprobación",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aprobación del tema y suficiencia",
+                  "actor": "Limen",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "Apruebo: T10 — Realizacion y evaluacion experimental"
+                  }
+                }
+              ]
+            }
+          ],
+          "state": "Answered"
+        }
+      ],
+      "subtopics": []
+    }
+  ],
+  "pendingConsequences": [
+    {
+      "id": "C1",
+      "proposal": "Roles situados, no necesariamente identidades permanentes.",
+      "state": "Approved",
+      "originAnswerIds": [
+        "T1-Q3-C"
+      ],
+      "affectedTopicIds": [
+        "T2"
+      ],
+      "dependsOn": [],
+      "decision": {
+        "by": "Hernán",
+        "reference": "Apruebo la consecuencia C1."
+      }
+    },
+    {
+      "id": "C2",
+      "proposal": "Participacion no confiere por si sola autoridad ni implica aceptacion de compromisos.",
+      "state": "Approved",
+      "originAnswerIds": [
+        "T1-Q5-C",
+        "T1-Q6-C"
+      ],
+      "affectedTopicIds": [
+        "T3"
+      ],
+      "dependsOn": [],
+      "decision": {
+        "by": "Hernán",
+        "reference": "Apruebo la consecuencia C2."
+      }
+    },
+    {
+      "id": "C3",
+      "proposal": "Admitir capacidades internas y externas; procedencia no basta para pertinencia.",
+      "state": "Approved",
+      "originAnswerIds": [
+        "T1-Q1-D",
+        "T1-Q2-D"
+      ],
+      "affectedTopicIds": [
+        "T5"
+      ],
+      "dependsOn": [],
+      "decision": {
+        "by": "Hernán",
+        "reference": "Apruebo la consecuencia C3."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "retrospective-import",
+      "revision": 0,
+      "type": "retrospectiveImport",
+      "targetIds": [
+        "orientation",
+        "T1",
+        "T2",
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Materialización directa desde checkpoint y transcripción; no ejecutada mediante CLI oficial.",
+        "observation": "VSlices tiene un simil con \"the game\", da igual si no quieres jugar, ya estas jugando y perdiste. Si no te acuerdas, sigues jugando",
+        "interactionPreference": "Formularios para preguntas independientes; admitir respuestas parciales."
+      },
+      "before": {}
+    },
+    {
+      "id": "revision-1-propuestas",
+      "revision": 1,
+      "type": "manualUpdate",
+      "targetIds": [
+        "T2-Q1",
+        "T2-Q1-C",
+        "T2-Q2",
+        "T2-Q2-C",
+        "T2-Q3",
+        "T2-Q3-C",
+        "T2-Q4",
+        "T2-Q4-D",
+        "T2-Q5",
+        "T2-Q5-C",
+        "T2-Q6",
+        "T2-Q6-C",
+        "T3-Q1",
+        "T3-Q1-P",
+        "T3-Q2",
+        "T3-Q2-P",
+        "T3-Q3",
+        "T3-Q3-P",
+        "T3-Q4",
+        "T3-Q4-P",
+        "T3-Q5",
+        "T3-Q5-P",
+        "T3-Q6",
+        "T3-Q6-P",
+        "T4-Q1",
+        "T4-Q1-P",
+        "T4-Q2",
+        "T4-Q2-P",
+        "T4-Q3",
+        "T4-Q3-P",
+        "T4-Q4",
+        "T4-Q4-P",
+        "T4-Q5",
+        "T4-Q5-P",
+        "T4-Q6",
+        "T4-Q6-P",
+        "T5-Q1",
+        "T5-Q1-P",
+        "T5-Q2",
+        "T5-Q2-P",
+        "T5-Q3",
+        "T5-Q3-P",
+        "T5-Q4",
+        "T5-Q4-P",
+        "T5-Q5",
+        "T5-Q5-P",
+        "T5-Q6",
+        "T5-Q6-P",
+        "T5-Q7",
+        "T5-Q7-P",
+        "T6-Q1",
+        "T6-Q1-P",
+        "T6-Q2",
+        "T6-Q2-P",
+        "T6-Q3",
+        "T6-Q3-P",
+        "T6-Q4",
+        "T6-Q4-P",
+        "T6-Q5",
+        "T6-Q5-P",
+        "T6-Q6",
+        "T6-Q6-P",
+        "T6-Q7",
+        "T6-Q7-P",
+        "T7-Q1",
+        "T7-Q1-P",
+        "T7-Q2",
+        "T7-Q2-P",
+        "T7-Q3",
+        "T7-Q3-P",
+        "T7-Q4",
+        "T7-Q4-P",
+        "T7-Q5",
+        "T7-Q5-P",
+        "T7-Q6",
+        "T7-Q6-P",
+        "T7-Q7",
+        "T7-Q7-P",
+        "T8-Q1",
+        "T8-Q1-P",
+        "T8-Q2",
+        "T8-Q2-P",
+        "T8-Q3",
+        "T8-Q3-P",
+        "T8-Q4",
+        "T8-Q4-P",
+        "T8-Q5",
+        "T8-Q5-P",
+        "T8-Q6",
+        "T8-Q6-P",
+        "T8-Q7",
+        "T8-Q7-P",
+        "T9-Q1",
+        "T9-Q1-P",
+        "T9-Q2",
+        "T9-Q2-P",
+        "T9-Q3",
+        "T9-Q3-P",
+        "T9-Q4",
+        "T9-Q4-P",
+        "T9-Q5",
+        "T9-Q5-P",
+        "T9-Q6",
+        "T9-Q6-P",
+        "T9-Q7",
+        "T9-Q7-P",
+        "T10-Q1",
+        "T10-Q1-P",
+        "T10-Q2",
+        "T10-Q2-P",
+        "T10-Q3",
+        "T10-Q3-P",
+        "T10-Q4",
+        "T10-Q4-P",
+        "T10-Q5",
+        "T10-Q5-P",
+        "T10-Q6",
+        "T10-Q6-P",
+        "T10-Q7",
+        "T10-Q7-P"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Registrar decisiones T2 y propuestas integrales T3-T10",
+        "interactionPreference": "Aprobación o rechazo por tema y observaciones; admitir respuestas parciales."
+      },
+      "before": {
+        "T2-Q1": {
+          "currentAnswerId": "T2-Q1-C",
+          "state": "Partial"
+        },
+        "T2-Q2": {
+          "currentAnswerId": "T2-Q2-C",
+          "state": "Partial"
+        },
+        "T2-Q3": {
+          "currentAnswerId": "T2-Q3-C",
+          "state": "Partial"
+        },
+        "T2-Q4": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T2-Q5": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T2-Q6": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        }
+      }
+    },
+    {
+      "id": "revision-2-approvals",
+      "revision": 2,
+      "type": "manualUpdate",
+      "targetIds": [
+        "T2-Q1",
+        "T2-Q1-C",
+        "T2-Q2",
+        "T2-Q2-C",
+        "T2-Q3",
+        "T2-Q3-C",
+        "T2-Q4",
+        "T2-Q4-D",
+        "T2-Q5",
+        "T2-Q5-C",
+        "T2-Q6",
+        "T2-Q6-C",
+        "T3-Q1",
+        "T3-Q1-P",
+        "T3-Q2",
+        "T3-Q2-P",
+        "T3-Q3",
+        "T3-Q3-P",
+        "T3-Q4",
+        "T3-Q4-P",
+        "T3-Q5",
+        "T3-Q5-P",
+        "T3-Q6",
+        "T3-Q6-P",
+        "T4-Q1",
+        "T4-Q1-P",
+        "T4-Q2",
+        "T4-Q2-P",
+        "T4-Q3",
+        "T4-Q3-P",
+        "T4-Q4",
+        "T4-Q4-P",
+        "T4-Q5",
+        "T4-Q5-P",
+        "T4-Q6",
+        "T4-Q6-P",
+        "T5-Q1",
+        "T5-Q1-P",
+        "T5-Q2",
+        "T5-Q2-P",
+        "T5-Q3",
+        "T5-Q3-P",
+        "T5-Q4",
+        "T5-Q4-P",
+        "T5-Q5",
+        "T5-Q5-P",
+        "T5-Q6",
+        "T5-Q6-P",
+        "T5-Q7",
+        "T5-Q7-P",
+        "T6-Q1",
+        "T6-Q1-P",
+        "T6-Q2",
+        "T6-Q2-P",
+        "T6-Q3",
+        "T6-Q3-P",
+        "T6-Q4",
+        "T6-Q4-P",
+        "T6-Q5",
+        "T6-Q5-P",
+        "T6-Q6",
+        "T6-Q6-P",
+        "T6-Q7",
+        "T6-Q7-P",
+        "T7-Q1",
+        "T7-Q1-P",
+        "T7-Q2",
+        "T7-Q2-P",
+        "T7-Q3",
+        "T7-Q3-P",
+        "T7-Q4",
+        "T7-Q4-P",
+        "T7-Q5",
+        "T7-Q5-P",
+        "T7-Q6",
+        "T7-Q6-P",
+        "T7-Q7",
+        "T7-Q7-P",
+        "T8-Q1",
+        "T8-Q1-P",
+        "T8-Q2",
+        "T8-Q2-P",
+        "T8-Q3",
+        "T8-Q3-P",
+        "T8-Q4",
+        "T8-Q4-P",
+        "T8-Q5",
+        "T8-Q5-P",
+        "T8-Q6",
+        "T8-Q6-P",
+        "T8-Q7",
+        "T8-Q7-P",
+        "T9-Q1",
+        "T9-Q1-P",
+        "T9-Q2",
+        "T9-Q2-P",
+        "T9-Q3",
+        "T9-Q3-P",
+        "T9-Q4",
+        "T9-Q4-P",
+        "T9-Q5",
+        "T9-Q5-P",
+        "T9-Q6",
+        "T9-Q6-P",
+        "T9-Q7",
+        "T9-Q7-P",
+        "T10-Q1",
+        "T10-Q1-P",
+        "T10-Q2",
+        "T10-Q2-P",
+        "T10-Q3",
+        "T10-Q3-P",
+        "T10-Q4",
+        "T10-Q4-P",
+        "T10-Q5",
+        "T10-Q5-P",
+        "T10-Q6",
+        "T10-Q6-P",
+        "T10-Q7",
+        "T10-Q7-P",
+        "T7-Q8",
+        "T7-Q8-P"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Aprobaciones explícitas T2-T10 y T7-Q8",
+        "observation": "Yo acá te quiero agregar algo, lo normal es que haya una división clara entre los roles de un agente inferencial y un agente humano. Quiero que quede claro que esta diferención no es jerarquica, es unicamente debido a que un agente humano tiene un analisis de impacto más completo, dada su naturaleza de agente humano, pero no porque sea humano y el otro."
+      },
+      "before": {
+        "T2-Q1": {
+          "currentAnswerId": "T2-Q1-C",
+          "state": "Answered"
+        },
+        "T2-Q2": {
+          "currentAnswerId": "T2-Q2-C",
+          "state": "Answered"
+        },
+        "T2-Q3": {
+          "currentAnswerId": "T2-Q3-C",
+          "state": "Answered"
+        },
+        "T2-Q4": {
+          "currentAnswerId": "T2-Q4-D",
+          "state": "Partial"
+        },
+        "T2-Q5": {
+          "currentAnswerId": "T2-Q5-C",
+          "state": "Partial"
+        },
+        "T2-Q6": {
+          "currentAnswerId": "T2-Q6-C",
+          "state": "Partial"
+        },
+        "T3-Q1": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T3-Q2": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T3-Q3": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T3-Q4": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T3-Q5": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T3-Q6": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T4-Q1": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T4-Q2": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T4-Q3": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T4-Q4": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T4-Q5": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T4-Q6": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T5-Q1": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T5-Q2": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T5-Q3": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T5-Q4": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T5-Q5": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T5-Q6": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T5-Q7": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T6-Q1": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T6-Q2": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T6-Q3": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T6-Q4": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T6-Q5": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T6-Q6": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T6-Q7": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T7-Q1": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T7-Q2": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T7-Q3": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T7-Q4": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T7-Q5": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T7-Q6": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T7-Q7": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T8-Q1": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T8-Q2": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T8-Q3": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T8-Q4": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T8-Q5": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T8-Q6": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T8-Q7": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T9-Q1": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T9-Q2": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T9-Q3": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T9-Q4": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T9-Q5": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T9-Q6": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T9-Q7": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T10-Q1": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T10-Q2": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T10-Q3": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T10-Q4": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T10-Q5": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T10-Q6": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        },
+        "T10-Q7": {
+          "currentAnswerId": null,
+          "state": "Pending"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "checkpoint",
+      "uri": "semantic-pressure-participacion.json",
+      "role": "Checkpoint retrospectivo original"
+    },
+    {
+      "id": "transcripcion",
+      "uri": "conversation:2026-12-23",
+      "role": "Preguntas originales aportadas por Hernán, decisiones y confirmaciones; localizador descriptivo, no enlace verificable."
+    }
+  ]
+}
